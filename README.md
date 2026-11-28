@@ -52,7 +52,6 @@ Líder de Transformación Digital y DPO (Delegado de Protección de Datos) en Em
 
 **Plataforma**
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Podman](https://img.shields.io/badge/Podman-892CA0?style=for-the-badge&logo=podman&logoColor=white)
 ![Linux Server](https://img.shields.io/badge/Linux%20Server-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![AWS](assets/badges/aws.svg)
