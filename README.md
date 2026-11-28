@@ -22,9 +22,15 @@
 
 <br>
 
-<h2 align="center">Enfoque: Outcome as a Service (OaaS)</h2>
+<div align="center">
 
-<p align="center"><strong>Un cliente industrial no necesita sensores, servidores ni software: necesita un resultado.</strong><br>Con OaaS, la tecnología pasa a ser el medio, y lo que se entrega y se mide es el resultado del proceso.</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/oaas-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/oaas-light.svg">
+  <img alt="Enfoque: Outcome as a Service (OaaS)" src="assets/oaas-light.svg" width="100%">
+</picture>
+
+</div>
 
 <br>
 
@@ -77,7 +83,7 @@
   </picture>
 </p>
 
-<p align="center"><sub>Automatización industrial</sub></p>
+<p align="center"><sub>Automatización y diseño</sub></p>
 
 <p align="center">
   <picture>
@@ -96,14 +102,14 @@
     <img src="assets/stack/plcnext-engineer-light.svg" alt="PLCnext Engineer" width="92">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/iec-61131-3-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/stack/iec-61131-3-light.svg">
-    <img src="assets/stack/iec-61131-3-light.svg" alt="IEC 61131-3" width="92">
-  </picture>
-  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stack/autocad-electrical-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/stack/autocad-electrical-light.svg">
     <img src="assets/stack/autocad-electrical-light.svg" alt="AutoCAD Electrical" width="92">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/blender-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/blender-light.svg">
+    <img src="assets/stack/blender-light.svg" alt="Blender" width="92">
   </picture>
 </p>
 
@@ -161,9 +167,9 @@
     <img src="assets/stack/claude-code-light.svg" alt="Claude Code" width="92">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/kimi-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/stack/kimi-light.svg">
-    <img src="assets/stack/kimi-light.svg" alt="Kimi" width="92">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/kimi-code-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/kimi-code-light.svg">
+    <img src="assets/stack/kimi-code-light.svg" alt="Kimi Code" width="92">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stack/rag-dark.svg">
