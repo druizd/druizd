@@ -1,96 +1,91 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-labelledby="t">
   <title id="t">Flujo en cuatro etapas: capturar datos, protegerlos, decidir con ellos y lograr un resultado medible</title>
   <style>
-    .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif; }
-    .ttl { font-size: 26px; font-weight: 600; letter-spacing: -0.4px; text-anchor: middle; fill: #f2fafc; }
-    .ttl.mid { font-size: 27px; font-weight: 700; fill: #6fd0ea; }
-    .ttl.big { font-size: 31px; font-weight: 700; fill: #8fdcf0; }
-    .cap { font-size: 17px; text-anchor: middle; fill: #a9cfdb; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif; } .mono { font-family: ui-monospace, 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace; }
+
+    .ttl { letter-spacing: -0.4px; text-anchor: middle; } .cap { font-size: 17px; text-anchor: middle; fill: #a9cfdb; }
     .ico { fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
-    .ic0, .ic2 { color: #6fb2c9; } .ic1, .ic3 { color: #8fdcf0; }
-    .bd0, .bd2 { stroke: rgba(143,220,240,0.40); } .bd1, .bd3 { stroke: #3fa3c4; }
-    .dot { fill: #8fdcf0; }
-    .bloom { fill: none; stroke: #8fdcf0; stroke-width: 2; opacity: 0; transform-box: fill-box; transform-origin: center; }
-    .wall { stroke: rgba(143,220,240,0.30); stroke-width: 12; }
-    .bore { stroke: #03283a; stroke-width: 8; }
-    .pfill { stroke: #3fa3c4; stroke-opacity: .38; stroke-width: 8; stroke-dasharray: 200; stroke-dashoffset: 0; }
-    .pdash { stroke: #8fdcf0; stroke-opacity: .85; stroke-width: 2.5; stroke-linecap: round; stroke-dasharray: 5 11; }
-    .arrow { fill: #8fdcf0; }
-    .rg { fill: none; stroke: #3fa3c4; }
-    .rg1 { opacity: .7; } .rg3 { opacity: 1; }
-    .res { fill: url(#rs); } .pro { fill: url(#rs); opacity: .8; }
-    @keyframes ic0{from{color:#5f8e9e}to{color:#6fb2c9}}@keyframes tt0{from{fill:#7da6b4}to{fill:#f2fafc}}@keyframes cp0{from{opacity:.5}to{opacity:1}}@keyframes bd0{from{stroke:rgba(143,220,240,0.12)}to{stroke:rgba(143,220,240,0.40)}}
-    @keyframes fillp0{from{stroke-dashoffset:200}to{stroke-dashoffset:0}}@keyframes arr0{from{fill:rgba(143,220,240,0.30)}to{fill:#8fdcf0}}
-    @keyframes ic1{from{color:#5f8e9e}to{color:#8fdcf0}}@keyframes tt1{from{fill:#7da6b4}to{fill:#6fd0ea}}@keyframes cp1{from{opacity:.5}to{opacity:1}}@keyframes bd1{from{stroke:rgba(143,220,240,0.12)}to{stroke:#3fa3c4}}
-    @keyframes fillp1{from{stroke-dashoffset:200}to{stroke-dashoffset:0}}@keyframes arr1{from{fill:rgba(143,220,240,0.30)}to{fill:#8fdcf0}}
-    @keyframes ic2{from{color:#5f8e9e}to{color:#6fb2c9}}@keyframes tt2{from{fill:#7da6b4}to{fill:#f2fafc}}@keyframes cp2{from{opacity:.5}to{opacity:1}}@keyframes bd2{from{stroke:rgba(143,220,240,0.12)}to{stroke:rgba(143,220,240,0.40)}}
-    @keyframes fillp2{from{stroke-dashoffset:200}to{stroke-dashoffset:0}}@keyframes arr2{from{fill:rgba(143,220,240,0.30)}to{fill:#8fdcf0}}
-    @keyframes ic3{from{color:#5f8e9e}to{color:#8fdcf0}}@keyframes tt3{from{fill:#7da6b4}to{fill:#8fdcf0}}@keyframes cp3{from{opacity:.5}to{opacity:1}}@keyframes bd3{from{stroke:rgba(143,220,240,0.12)}to{stroke:#3fa3c4}}
+    .track { stroke: rgba(143,220,240,0.20); stroke-width: 3; } .seg { stroke: #8fdcf0; stroke-width: 3; stroke-dasharray: 1; stroke-opacity: .55; }
+    .pgs, .pls { stroke-linecap: round; stroke-dasharray: .12 3; stroke-dashoffset: .12; opacity: 0; fill: none; }
+    .pgs { stroke: #8fdcf0; stroke-width: 9; stroke-opacity: .28; } .pls { stroke: #e6f9ff; stroke-width: 3.5; }
+    .rg { fill: none; stroke: #3fa3c4; } .rg1 { opacity: .7; } .res, .pro { fill: url(#rs); } .pro { opacity: .8; }
+    .rs { fill: #8fdcf0; fill-opacity: .22; stroke: #8fdcf0; opacity: 0; }
+    .rgl { fill: url(#rs); opacity: 0; }
+    @keyframes ic0{from{color:#5f8e9e}}@keyframes tt0{from{fill:#7da6b4}}@keyframes cp0{from{opacity:.5}}@keyframes bd0{from{stroke:rgba(143,220,240,0.12)}}
+    @keyframes ic1{from{color:#5f8e9e}}@keyframes tt1{from{fill:#7da6b4}}@keyframes cp1{from{opacity:.5}}@keyframes bd1{from{stroke:rgba(143,220,240,0.12)}}
+    @keyframes ic2{from{color:#5f8e9e}}@keyframes tt2{from{fill:#7da6b4}}@keyframes cp2{from{opacity:.5}}@keyframes bd2{from{stroke:rgba(143,220,240,0.12)}}
+    @keyframes ic3{from{color:#5f8e9e}}@keyframes tt3{from{fill:#7da6b4}}@keyframes cp3{from{opacity:.5}}@keyframes bd3{from{stroke:rgba(143,220,240,0.12)}}
+    @keyframes rs0{0%,0.00%{opacity:0}3.29%{opacity:0.6}5.92%{opacity:0.3}15.79%,100%{opacity:0}}
+    @keyframes pp0{0%,3.95%{stroke-dashoffset:.12;opacity:0}5.00%{opacity:.95}15.53%{opacity:.95}17.11%{stroke-dashoffset:-1;opacity:0}100%{stroke-dashoffset:-1;opacity:0}}
+    @keyframes rs1{0%,17.11%{opacity:0}20.39%{opacity:1}25.00%{opacity:0.5}36.84%,100%{opacity:0}}
+    @keyframes pp1{0%,21.05%{stroke-dashoffset:.12;opacity:0}22.11%{opacity:.95}32.63%{opacity:.95}34.21%{stroke-dashoffset:-1;opacity:0}100%{stroke-dashoffset:-1;opacity:0}}
+    @keyframes rs2{0%,34.21%{opacity:0}37.50%{opacity:0.6}40.79%{opacity:0.3}51.32%,100%{opacity:0}}
+    @keyframes pp2{0%,38.16%{stroke-dashoffset:.12;opacity:0}39.21%{opacity:.95}49.74%{opacity:.95}51.32%{stroke-dashoffset:-1;opacity:0}100%{stroke-dashoffset:-1;opacity:0}}
+    @keyframes rs3{0%,51.32%{opacity:0}56.58%{opacity:1}76.32%{opacity:1}88.16%,100%{opacity:0}}
+    @keyframes rgl{0%,51.32%{opacity:.0}60.53%{opacity:.9}76.32%{opacity:.9}88.16%,100%{opacity:0}}
     @media (prefers-reduced-motion: no-preference) {
-      .ic0{animation:ic0 .7s cubic-bezier(0.22, 1, 0.36, 1) 0.6s both}.tt0{animation:tt0 .7s cubic-bezier(0.22, 1, 0.36, 1) 0.6s both}.cp0{animation:cp0 .7s cubic-bezier(0.22, 1, 0.36, 1) 0.6s both}.bd0{animation:bd0 .7s cubic-bezier(0.22, 1, 0.36, 1) 0.6s both}.ld0{animation:ledon .5s ease 0.6s both}.lr0{animation:bloom .9s ease-out 0.6s both}
-      .pf0{animation:fillp0 0.9s cubic-bezier(.45,0,.2,1) 1s both}.pa0{animation:arr0 .5s ease 1.7s both}.pd0{animation:fade 1s ease 1.9s both,flow 2.6s linear 1.9s infinite}
-      .ic1{animation:ic1 .7s cubic-bezier(0.22, 1, 0.36, 1) 1.9s both}.tt1{animation:tt1 .7s cubic-bezier(0.22, 1, 0.36, 1) 1.9s both}.cp1{animation:cp1 .7s cubic-bezier(0.22, 1, 0.36, 1) 1.9s both}.bd1{animation:bd1 .7s cubic-bezier(0.22, 1, 0.36, 1) 1.9s both}.ld1{animation:ledon .5s ease 1.9s both}.lr1{animation:bloom .9s ease-out 1.9s both}
-      .rg1{animation:rgin 1s ease-out 1.9s both}
-      .pro{animation:rgin 1.2s ease 1.9s both}
-      .pf1{animation:fillp1 0.9s cubic-bezier(.45,0,.2,1) 2.3s both}.pa1{animation:arr1 .5s ease 2.9999999999999996s both}.pd1{animation:fade 1s ease 3.1999999999999997s both,flow 2.6s linear 3.1999999999999997s infinite}
-      .ic2{animation:ic2 .7s cubic-bezier(0.22, 1, 0.36, 1) 3.2s both}.tt2{animation:tt2 .7s cubic-bezier(0.22, 1, 0.36, 1) 3.2s both}.cp2{animation:cp2 .7s cubic-bezier(0.22, 1, 0.36, 1) 3.2s both}.bd2{animation:bd2 .7s cubic-bezier(0.22, 1, 0.36, 1) 3.2s both}.ld2{animation:ledon .5s ease 3.2s both}.lr2{animation:bloom .9s ease-out 3.2s both}
-      .pf2{animation:fillp2 0.9s cubic-bezier(.45,0,.2,1) 3.6s both}.pa2{animation:arr2 .5s ease 4.3s both}.pd2{animation:fade 1s ease 4.5s both,flow 2.6s linear 4.5s infinite}
-      .ic3{animation:ic3 .7s cubic-bezier(0.22, 1, 0.36, 1) 4.5s both}.tt3{animation:tt3 .7s cubic-bezier(0.22, 1, 0.36, 1) 4.5s both}.cp3{animation:cp3 .7s cubic-bezier(0.22, 1, 0.36, 1) 4.5s both}.bd3{animation:bd3 .7s cubic-bezier(0.22, 1, 0.36, 1) 4.5s both}.ld3{animation:ledon .5s ease 4.5s both}.lr3{animation:bloom .9s ease-out 4.5s both}
-      .rg3{animation:rgin 1s ease-out 4.5s both}
-      .res{animation:fade 1.4s ease 4.5s both}
-      }
-    @keyframes ledon { from { fill: rgba(143,220,240,0.22); } to { fill: #8fdcf0; } }
-    @keyframes bloom { 0% { opacity: .8; transform: scale(1); } 100% { opacity: 0; transform: scale(2.8); } }
-    @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
-    @keyframes rgin { from { opacity: 0; } }
-    @keyframes flow { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -16; } }
+      .ic0,.tt0,.cp0,.bd0{animation-duration:.7s;animation-timing-function:cubic-bezier(0.22, 1, 0.36, 1);animation-delay:0.5s;animation-fill-mode:both}.ic0{animation-name:ic0}.tt0{animation-name:tt0}.cp0{animation-name:cp0}.bd0{animation-name:bd0}
+      .rs0{animation:rs0 7.6s ease-in-out 6s infinite}
+      .sg0{animation:draw 0.9s cubic-bezier(.65,0,.35,1) 1s both}.pp0{animation:pp0 7.6s linear 6s infinite}
+      .ic1,.tt1,.cp1,.bd1{animation-duration:.7s;animation-timing-function:cubic-bezier(0.22, 1, 0.36, 1);animation-delay:1.9s;animation-fill-mode:both}.ic1{animation-name:ic1}.tt1{animation-name:tt1}.cp1{animation-name:cp1}.bd1{animation-name:bd1}
+      .rg1{animation:fade 1s ease 1.9s both}
+      .pro{animation:fade 1.2s ease 1.9s both}
+      .rs1{animation:rs1 7.6s ease-in-out 6s infinite}
+      .sg1{animation:draw 0.9s cubic-bezier(.65,0,.35,1) 2.4s both}.pp1{animation:pp1 7.6s linear 6s infinite}
+      .ic2,.tt2,.cp2,.bd2{animation-duration:.7s;animation-timing-function:cubic-bezier(0.22, 1, 0.36, 1);animation-delay:3.3s;animation-fill-mode:both}.ic2{animation-name:ic2}.tt2{animation-name:tt2}.cp2{animation-name:cp2}.bd2{animation-name:bd2}
+      .rs2{animation:rs2 7.6s ease-in-out 6s infinite}
+      .sg2{animation:draw 0.9s cubic-bezier(.65,0,.35,1) 3.8s both}.pp2{animation:pp2 7.6s linear 6s infinite}
+      .ic3,.tt3,.cp3,.bd3{animation-duration:.7s;animation-timing-function:cubic-bezier(0.22, 1, 0.36, 1);animation-delay:4.7s;animation-fill-mode:both}.ic3{animation-name:ic3}.tt3{animation-name:tt3}.cp3{animation-name:cp3}.bd3{animation-name:bd3}
+      .rg3{animation:fade 1s ease 4.7s both}
+      .res{animation:fade 1.4s ease 4.7s both}
+      .rs3{animation:rs3 7.6s ease-in-out 6s infinite}
+      .rgl{animation:rgl 7.6s ease-in-out 6s infinite}
+      
+    }
+    @keyframes fade { from { opacity: 0; } }
+    @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
   </style>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#01141c"/><stop offset="1" stop-color="#00314a"/></linearGradient>
-    <radialGradient id="rs" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#3fa3c4" stop-opacity="0.3"/><stop offset="1" stop-color="#3fa3c4" stop-opacity="0"/></radialGradient>
-    <pattern id="gp" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="rgba(143,220,240,0.055)" stroke-width="1"/></pattern>
-    <clipPath id="c"><rect width="1200" height="260" rx="28"/></clipPath>
-  </defs>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#01141c"/><stop offset="1" stop-color="#00314a"/></linearGradient>
+    <radialGradient id="rs"><stop offset="0" stop-color="#3fa3c4" stop-opacity="0.3"/><stop offset="1" stop-color="#3fa3c4" stop-opacity="0"/></radialGradient>
+    <clipPath id="c"><rect width="1200" height="260" rx="28"/></clipPath></defs>
   <rect width="1200" height="260" rx="28" fill="url(#bg)"/>
-  <g clip-path="url(#c)" aria-hidden="true">
-    <rect width="1200" height="260" fill="url(#gp)"/>
-    <circle class="pro" cx="450" cy="72" r="100"/>
-    <circle class="res" cx="1050" cy="72" r="140"/>
-    <line class="wall" x1="196" y1="72" x2="388" y2="72"/><line class="bore" x1="196" y1="72" x2="388" y2="72"/><line class="pfill pf0" x1="196" y1="72" x2="388" y2="72"/><line class="pdash pd0" x1="202" y1="72" x2="384" y2="72"/><path class="arrow pa0" d="M387 65L398 72L387 79Z"/>
-    <line class="wall" x1="500" y1="72" x2="692" y2="72"/><line class="bore" x1="500" y1="72" x2="692" y2="72"/><line class="pfill pf1" x1="500" y1="72" x2="692" y2="72"/><line class="pdash pd1" x1="506" y1="72" x2="688" y2="72"/><path class="arrow pa1" d="M691 65L702 72L691 79Z"/>
-    <line class="wall" x1="796" y1="72" x2="980" y2="72"/><line class="bore" x1="796" y1="72" x2="980" y2="72"/><line class="pfill pf2" x1="796" y1="72" x2="980" y2="72"/><line class="pdash pd2" x1="802" y1="72" x2="976" y2="72"/><path class="arrow pa2" d="M979 65L990 72L979 79Z"/>
-    <rect x="106" y="28" width="88" height="88" rx="14" fill="#052c3d"/>
-    <rect class="bd bd0" x="106.75" y="28.75" width="86.5" height="86.5" rx="13.3" fill="none" stroke-width="1.5"/>
-    <circle class="bloom lr0" cx="180" cy="42" r="4.5"/><circle class="dot ld0" cx="180" cy="42" r="4.5"/>
-    <g class="ico ic0" transform="translate(150 72) scale(1)"><g transform="translate(3 0)"><circle cx="-9" cy="0" r="3" fill="currentColor" stroke="none"/><path d="M-3.2 -6.9A9 9 0 0 1 -3.2 6.9M1.3 -12.3A16 16 0 0 1 1.3 12.3M5.8 -17.6A23 23 0 0 1 5.8 17.6"/></g></g>
-    <rect class="rg rg1" x="395" y="17" width="110" height="110" rx="20" stroke-width="2"/>
-    <rect x="402" y="24" width="96" height="96" rx="14" fill="#052c3d"/>
-    <rect x="402" y="24" width="96" height="96" rx="14" fill="#3fa3c4" fill-opacity="0.11"/>
-    <rect class="bd bd1" x="402.75" y="24.75" width="94.5" height="94.5" rx="13.3" fill="none" stroke-width="2"/>
-    <circle class="bloom lr1" cx="484" cy="38" r="5"/><circle class="dot ld1" cx="484" cy="38" r="5"/>
-    <g class="ico ic1" transform="translate(450 72) scale(1.1)"><path d="M0 -21L16 -15V2C16 12 8 19 0 22C-8 19 -16 12 -16 2V-15Z"/><path d="M-7 2L-2 7L8 -6"/></g>
-    <rect x="706" y="28" width="88" height="88" rx="14" fill="#052c3d"/>
-    <rect class="bd bd2" x="706.75" y="28.75" width="86.5" height="86.5" rx="13.3" fill="none" stroke-width="1.5"/>
-    <circle class="bloom lr2" cx="780" cy="42" r="4.5"/><circle class="dot ld2" cx="780" cy="42" r="4.5"/>
-    <g class="ico ic2" transform="translate(750 72) scale(1)"><rect x="-16" y="4" width="9" height="14" rx="2"/><rect x="-4.5" y="-4" width="9" height="22" rx="2"/><rect x="7" y="-14" width="9" height="32" rx="2"/></g>
-    <rect class="rg rg3" x="987" y="9" width="126" height="126" rx="22" stroke-width="2.5"/>
-    <rect x="994" y="16" width="112" height="112" rx="14" fill="#052c3d"/>
-    <rect x="994" y="16" width="112" height="112" rx="14" fill="#3fa3c4" fill-opacity="0.22"/>
-    <rect class="bd bd3" x="994.75" y="16.75" width="110.5" height="110.5" rx="13.3" fill="none" stroke-width="2.5"/>
-    <circle class="bloom lr3" cx="1092" cy="30" r="5.5"/><circle class="dot ld3" cx="1092" cy="30" r="5.5"/>
-    <g class="ico ic3" transform="translate(1050 72) scale(1.3)"><circle r="21"/><circle r="11"/><circle r="2.5" fill="currentColor" stroke="none"/></g>
+  <g clip-path="url(#c)" aria-hidden="true"><circle class="pro" cx="450" cy="72" r="100"/><circle class="res" cx="1050" cy="72" r="140"/><circle class="rgl" cx="1050" cy="72" r="170"/>
+    <rect x="106" y="28" width="88" height="88" rx="26" fill="#052c3d"/>
+    <rect class="bd0" x="106.5" y="28.5" width="87" height="87" rx="25.5" fill="none" stroke="rgba(143,220,240,0.24)" stroke-width="1"/>
+    <rect class="rs rs0" x="107" y="29" width="86" height="86" rx="25" stroke-width="1.75"/>
+    <g class="ico ic0" style="color:#6fb2c9" transform="translate(150 72) scale(1)"><g transform="translate(3 0)"><circle cx="-9" cy="0" r="3" fill="currentColor" stroke="none"/><path d="M-3.2 -6.9A9 9 0 0 1 -3.2 6.9M1.3 -12.3A16 16 0 0 1 1.3 12.3M5.8 -17.6A23 23 0 0 1 5.8 17.6"/></g></g>
+    <line class="track" x1="210" y1="72" x2="386" y2="72"/><line class="seg sg0" x1="210" y1="72" x2="386" y2="72" pathLength="1"/><line class="pgs pp0" x1="210" y1="72" x2="386" y2="72" pathLength="1"/><line class="pls pp0" x1="210" y1="72" x2="386" y2="72" pathLength="1"/>
+    <rect class="rg rg1" x="395" y="17" width="110" height="110" rx="32" stroke-width="2"/>
+    <rect x="402" y="24" width="96" height="96" rx="26" fill="#052c3d"/>
+    <rect x="402" y="24" width="96" height="96" rx="26" fill="#3fa3c4" fill-opacity="0.11"/>
+    <rect class="bd1" x="402.5" y="24.5" width="95" height="95" rx="25.5" fill="none" stroke="#3fa3c4" stroke-width="2"/>
+    <rect class="rs rs1" x="403" y="25" width="94" height="94" rx="25" stroke-width="1.75"/>
+    <g class="ico ic1" style="color:#8fdcf0" transform="translate(450 72) scale(1.1)"><path d="M0 -21L16 -15V2C16 12 8 19 0 22C-8 19 -16 12 -16 2V-15Z"/><path d="M-7 2L-2 7L8 -6"/></g>
+    <line class="track" x1="514" y1="72" x2="690" y2="72"/><line class="seg sg1" x1="514" y1="72" x2="690" y2="72" pathLength="1"/><line class="pgs pp1" x1="514" y1="72" x2="690" y2="72" pathLength="1"/><line class="pls pp1" x1="514" y1="72" x2="690" y2="72" pathLength="1"/>
+    <rect x="706" y="28" width="88" height="88" rx="26" fill="#052c3d"/>
+    <rect class="bd2" x="706.5" y="28.5" width="87" height="87" rx="25.5" fill="none" stroke="rgba(143,220,240,0.24)" stroke-width="1"/>
+    <rect class="rs rs2" x="707" y="29" width="86" height="86" rx="25" stroke-width="1.75"/>
+    <g class="ico ic2" style="color:#6fb2c9" transform="translate(750 72) scale(1)"><rect x="-16" y="4" width="9" height="14" rx="2"/><rect x="-4.5" y="-4" width="9" height="22" rx="2"/><rect x="7" y="-14" width="9" height="32" rx="2"/></g>
+    <line class="track" x1="810" y1="72" x2="978" y2="72"/><line class="seg sg2" x1="810" y1="72" x2="978" y2="72" pathLength="1"/><line class="pgs pp2" x1="810" y1="72" x2="978" y2="72" pathLength="1"/><line class="pls pp2" x1="810" y1="72" x2="978" y2="72" pathLength="1"/>
+    <rect class="rg rg3" x="987" y="9" width="126" height="126" rx="32" stroke-width="2.5"/>
+    <rect x="994" y="16" width="112" height="112" rx="26" fill="#052c3d"/>
+    <rect x="994" y="16" width="112" height="112" rx="26" fill="#3fa3c4" fill-opacity="0.22"/>
+    <rect class="bd3" x="994.5" y="16.5" width="111" height="111" rx="25.5" fill="none" stroke="#3fa3c4" stroke-width="2.5"/>
+    <rect class="rs rs3" x="995" y="17" width="110" height="110" rx="25" stroke-width="2.5"/>
+    <g class="ico ic3" style="color:#8fdcf0" transform="translate(1050 72) scale(1.3)"><circle r="21"/><circle r="11"/><circle r="2.5" fill="currentColor" stroke="none"/></g>
     </g>
   <rect x=".5" y=".5" width="1199" height="259" rx="27.5" fill="none" stroke="rgba(143,220,240,0.18)"/>
-  <text class="sans ttl tt0" x="150" y="170">Capturar</text>
+  <text class="sans ttl tt0" style="fill:#f2fafc;font-size:26px;font-weight:600" x="150" y="170">Capturar</text>
   <text class="sans cap cp0" x="150" y="202">Datos de sensores</text>
   <text class="sans cap cp0" x="150" y="226">y sistemas</text>
-  <text class="sans ttl tt1 mid" x="450" y="170">Proteger</text>
+  <text class="sans ttl tt1" style="fill:#6fd0ea;font-size:27px;font-weight:700" x="450" y="170">Proteger</text>
   <text class="sans cap cp1" x="450" y="202">Privacidad y seguridad</text>
   <text class="sans cap cp1" x="450" y="226">desde el diseño</text>
-  <text class="sans ttl tt2" x="750" y="170">Decidir</text>
+  <text class="sans ttl tt2" style="fill:#f2fafc;font-size:26px;font-weight:600" x="750" y="170">Decidir</text>
   <text class="sans cap cp2" x="750" y="202">Información útil</text>
   <text class="sans cap cp2" x="750" y="226">para cada área</text>
-  <text class="sans ttl tt3 big" x="1050" y="176">Resultado</text>
+  <text class="sans ttl tt3" style="fill:#8fdcf0;font-size:31px;font-weight:700" x="1050" y="176">Resultado</text>
   <text class="sans cap cp3" x="1050" y="208">Un resultado medible</text>
   <text class="sans cap cp3" x="1050" y="232">para el cliente</text>
-  </svg>
+  
+</svg>

@@ -1,75 +1,77 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="t">
   <title id="t">Dylan Ruiz, Líder de Transformación Digital y DPO</title>
   <style>
-    .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif; }
-    .mono { font-family: ui-monospace, 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace; }
-    .lab { font-size: 14px; fill: #1c1c1c; letter-spacing: 1px; }
-    .dot { fill: #005f7f; }
-    .bloom { fill: none; stroke: #005f7f; stroke-width: 2; opacity: 0; transform-box: fill-box; transform-origin: center; }
-    .title { font-size: 78px; font-weight: 700; letter-spacing: -2.6px; fill: #1c1c1c; }
-    .role { font-size: 27px; font-weight: 400; letter-spacing: -0.2px; fill: #4b5b61; }
-    .grid { stroke: rgba(0,95,127,0.075); stroke-width: 1; }
-    .hair { stroke: rgba(0,95,127,0.34); stroke-width: 1; fill: none; }
-    .brk { stroke: #005f7f; stroke-width: 2.5; fill: none; stroke-linecap: square; }
-    .tick { stroke: rgba(0,95,127,0.34); stroke-width: 1; }
-    .trend { fill: none; stroke: #3fa3c4; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
-    .endm { fill: #005f7f; transform-box: fill-box; transform-origin: center; }
-    .endring { fill: none; stroke: #005f7f; stroke-width: 2; opacity: .55; transform-box: fill-box; transform-origin: center; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif; } .mono { font-family: ui-monospace, 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace; }
+
+    .kicker { font-size: 14px; font-weight: 600; letter-spacing: 3px; fill: #005f7f; }
+    .name { font-size: 76px; font-weight: 700; letter-spacing: -2.4px; fill: #1c1c1c; }
+    .role { font-size: 30px; fill: #0b5c78; }
+    .rule { stroke: rgba(0,95,127,0.24); stroke-width: 1; }
+    .rail { fill: none; stroke: rgba(0,95,127,0.55); stroke-width: 2.5; stroke-linejoin: round; stroke-dasharray: 1; }
+    .pg, .pl { fill: none; stroke-linejoin: round; stroke-linecap: round; stroke-dasharray: 9 200; stroke-dashoffset: 9; opacity: 0; }
+    .pg { stroke: #3fa3c4; stroke-width: 9; stroke-opacity: .22; } .pl { stroke: #005f7f; stroke-width: 3; }
+    .core { fill: #005f7f; transform-box: fill-box; transform-origin: center; } .ring { fill: none; stroke: #3fa3c4; stroke-width: 2.5; opacity: .55; transform-box: fill-box; transform-origin: center; }
+    .nd { transform-box: fill-box; transform-origin: center; }
+    .caret { fill: #005f7f; }
     @media (prefers-reduced-motion: no-preference) {
-      .frame { animation: fade .9s ease .1s both; }
-      .title { animation: rise 1.1s cubic-bezier(0.22, 1, 0.36, 1) .5s both; }
-      .role { animation: rise 1.1s cubic-bezier(0.22, 1, 0.36, 1) .75s both; }
-      .rv { animation: trace 2.2s cubic-bezier(.45,0,.2,1) 2.4s both; }
-      .endm { animation: pop .8s cubic-bezier(0.22, 1, 0.36, 1) 4.5s both; }
-      .endring { animation: settle 1.1s ease-out 4.5s both; }
-      .d0 { animation: ledon .5s ease 0.9s both; }
-      .lb0 { animation: labon .5s ease 0.9s both; }
-      .b0 { animation: bloom .9s ease-out 0.9s both; }
-      .d1 { animation: ledon .5s ease 1.4s both; }
-      .lb1 { animation: labon .5s ease 1.4s both; }
-      .b1 { animation: bloom .9s ease-out 1.4s both; }
-      .d2 { animation: ledon .5s ease 1.9s both; }
-      .lb2 { animation: labon .5s ease 1.9s both; }
-      .b2 { animation: bloom .9s ease-out 1.9s both; }
+      .kicker { animation: rise .9s cubic-bezier(0.22, 1, 0.36, 1) .1s both; }
+      .name { animation: rise 1s cubic-bezier(0.22, 1, 0.36, 1) .3s both; }
+      .reveal { animation: type 1.7s steps(37, end) 1.1s both; }
+      .caret { animation: cmove 1.7s steps(37, end) 1.1s both, cblink 1.1s steps(1) 2.9s infinite; }
+      .r0 { animation: draw 1.6s cubic-bezier(0.22, 1, 0.36, 1) 1.30s both; }
+      .r1 { animation: draw 1.6s cubic-bezier(0.22, 1, 0.36, 1) 1.65s both; }
+      .r2 { animation: draw 1.6s cubic-bezier(0.22, 1, 0.36, 1) 2.00s both; }
+      .nd { animation: pop .8s cubic-bezier(0.22, 1, 0.36, 1) both; }
+      .rule { animation: fade 1s ease .1s both; }
+      .pu0 { animation: pu0 4.6s linear 4.80s infinite; }
+      .pu1 { animation: pu1 5.9s linear 6.30s infinite; }
+      .pu2 { animation: pu2 7.3s linear 7.60s infinite; }
+      .rg0{animation:nr0 4.6s ease-out 4.80s infinite}.cr0{animation:nc0 4.6s ease-out 4.80s infinite}
+      .rg1{animation:nr1 4.6s ease-out 4.80s infinite}.cr1{animation:nc1 4.6s ease-out 4.80s infinite}
+      .rg2{animation:nr2 5.9s ease-out 6.30s infinite}.cr2{animation:nc2 5.9s ease-out 6.30s infinite}
+      .rg3{animation:nr3 7.3s ease-out 7.60s infinite}.cr3{animation:nc3 7.3s ease-out 7.60s infinite}
+      .rg4{animation:nr4 7.3s ease-out 7.60s infinite}.cr4{animation:nc4 7.3s ease-out 7.60s infinite}
     }
-    @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
-    @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
-    @keyframes ledon { from { fill: rgba(0,95,127,0.22); } to { fill: #005f7f; } }
-    @keyframes labon { from { fill: #4b5b61; opacity: .45; } to { fill: #1c1c1c; opacity: 1; } }
-    @keyframes bloom { 0% { opacity: .8; transform: scale(1); } 100% { opacity: 0; transform: scale(2.8); } }
-    @keyframes trace { from { width: 0; } to { width: 440px; } }
-    @keyframes pop { from { opacity: 0; transform: scale(.3); } to { opacity: 1; transform: scale(1); } }
-    @keyframes settle { 0% { opacity: 0; transform: scale(.6); } 50% { opacity: .9; transform: scale(1.25); } 100% { opacity: .55; transform: scale(1); } }
+    @keyframes rise { from { opacity: 0; transform: translateY(12px); } }
+    @keyframes fade { from { opacity: 0; } }
+    @keyframes type { from { width: 0; } to { width: 660px; } }
+    @keyframes cmove { from { transform: translateX(-660px); } }
+    @keyframes cblink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+    @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+    @keyframes pop { from { opacity: 0; transform: scale(.3); } }
+    @keyframes pu0{0%{stroke-dashoffset:9;opacity:0}3%{opacity:.95}39.13%{opacity:.95}43.48%{stroke-dashoffset:-100;opacity:0}100%{stroke-dashoffset:-100;opacity:0}}
+    @keyframes pu1{0%{stroke-dashoffset:9;opacity:0}3%{opacity:.95}27.46%{opacity:.95}30.51%{stroke-dashoffset:-100;opacity:0}100%{stroke-dashoffset:-100;opacity:0}}
+    @keyframes pu2{0%{stroke-dashoffset:9;opacity:0}3%{opacity:.95}27.12%{opacity:.95}30.14%{stroke-dashoffset:-100;opacity:0}100%{stroke-dashoffset:-100;opacity:0}}
+    @keyframes nr0{0%,40.68%{opacity:.55;transform:scale(1)}44.68%{opacity:1;transform:scale(1.5)}63.68%,100%{opacity:.55;transform:scale(1)}}@keyframes nc0{0%,40.68%{transform:scale(1)}44.68%{transform:scale(1.28)}59.68%,100%{transform:scale(1)}}
+    @keyframes nr1{0%,28.19%{opacity:.55;transform:scale(1)}32.19%{opacity:1;transform:scale(1.5)}51.19%,100%{opacity:.55;transform:scale(1)}}@keyframes nc1{0%,28.19%{transform:scale(1)}32.19%{transform:scale(1.28)}47.19%,100%{transform:scale(1)}}
+    @keyframes nr2{0%,28.25%{opacity:.55;transform:scale(1)}32.25%{opacity:1;transform:scale(1.5)}51.25%,100%{opacity:.55;transform:scale(1)}}@keyframes nc2{0%,28.25%{transform:scale(1)}32.25%{transform:scale(1.28)}47.25%,100%{transform:scale(1)}}
+    @keyframes nr3{0%,27.89%{opacity:.55;transform:scale(1)}31.89%{opacity:1;transform:scale(1.5)}50.89%,100%{opacity:.55;transform:scale(1)}}@keyframes nc3{0%,27.89%{transform:scale(1)}31.89%{transform:scale(1.28)}46.89%,100%{transform:scale(1)}}
+    @keyframes nr4{0%,16.80%{opacity:.55;transform:scale(1)}20.80%{opacity:1;transform:scale(1.5)}39.80%,100%{opacity:.55;transform:scale(1)}}@keyframes nc4{0%,16.80%{transform:scale(1)}20.80%{transform:scale(1.28)}35.80%,100%{transform:scale(1)}}
+    
   </style>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6fafb"/><stop offset="1" stop-color="#e3eff3"/></linearGradient>
-    <linearGradient id="ar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3fa3c4" stop-opacity="0.26"/><stop offset="1" stop-color="#3fa3c4" stop-opacity="0"/></linearGradient>
-    <pattern id="gp" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="rgba(0,95,127,0.075)" stroke-width="1"/></pattern>
-    <clipPath id="c"><rect width="1200" height="300" rx="28"/></clipPath>
-    <clipPath id="rv"><rect class="rv" x="716" y="60" width="440" height="200"/></clipPath>
-  </defs>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6fafb"/><stop offset="1" stop-color="#e3eff3"/></linearGradient>
+    <clipPath id="tc"><rect class="reveal" x="70" y="184" width="660" height="60"/></clipPath></defs>
   <rect width="1200" height="300" rx="28" fill="url(#bg)"/>
-  <g clip-path="url(#c)" aria-hidden="true"><g class="frame">
-    <rect width="1200" height="300" fill="url(#gp)"/>
-    <path class="hair" d="M40 62H1160"/>
-    <rect class="hair" x="700" y="84" width="460" height="184" rx="10"/>
-    <path class="brk" d="M700 106V84H722M1138 84H1160V106M700 246V268H722M1138 268H1160V246"/>
-    <path class="grid" d="M716 118H1144M716 160H1144M716 202H1144"/>
-    <path class="tick" d="M716 250H1144"/>
-    <path class="tick" d="M740 250v6M796 250v6M852 250v6M908 250v6M964 250v6M1020 250v6M1076 250v6M1132 250v6"/>
-  </g></g>
   <g aria-hidden="true">
-    <g clip-path="url(#rv)">
-      <path d="M724 214 C730.7 211.3 750.3 199.3 764 198 C777.7 196.7 791.3 210.3 806 206 C820.7 201.7 837.0 175.7 852 172 C867.0 168.3 881.0 188.0 896 184 C911.0 180.0 926.7 152.3 942 148 C957.3 143.7 972.7 162.7 988 158 C1003.3 153.3 1019.3 123.7 1034 120 C1048.7 116.3 1062.0 136.7 1076 136 C1090.0 135.3 1111.0 119.3 1118 116 L1118 250 L724 250 Z" fill="url(#ar)"/>
-      <path class="trend" d="M724 214 C730.7 211.3 750.3 199.3 764 198 C777.7 196.7 791.3 210.3 806 206 C820.7 201.7 837.0 175.7 852 172 C867.0 168.3 881.0 188.0 896 184 C911.0 180.0 926.7 152.3 942 148 C957.3 143.7 972.7 162.7 988 158 C1003.3 153.3 1019.3 123.7 1034 120 C1048.7 116.3 1062.0 136.7 1076 136 C1090.0 135.3 1111.0 119.3 1118 116"/>
-    </g>
-    <circle class="endring" cx="1118" cy="116" r="14"/>
-    <circle class="endm" cx="1118" cy="116" r="7"/>
-    <g class="led l0"><circle class="bloom b0" cx="64" cy="40" r="5"/><circle class="dot d0" cx="64" cy="40" r="5"/><text class="mono lab lb0" x="78" y="44.5" textLength="60" lengthAdjust="spacingAndGlyphs">OT / IT</text></g>
-    <g class="led l1"><circle class="bloom b1" cx="188" cy="40" r="5"/><circle class="dot d1" cx="188" cy="40" r="5"/><text class="mono lab lb1" x="202" y="44.5" textLength="190" lengthAdjust="spacingAndGlyphs">TRANSFORMACIÓN DIGITAL</text></g>
-    <g class="led l2"><circle class="bloom b2" cx="428" cy="40" r="5"/><circle class="dot d2" cx="428" cy="40" r="5"/><text class="mono lab lb2" x="442" y="44.5" textLength="164" lengthAdjust="spacingAndGlyphs">PROTECCIÓN DE DATOS</text></g>
+    <line class="rule" x1="0" y1="50" x2="1200" y2="50"/><line class="rule" x1="0" y1="250" x2="1200" y2="250"/>
+    <polyline class="rail r0" points="700,70 790,70 820,100 1000,100 1030,70 1130,70" pathLength="1"/>
+    <polyline class="rail r1" points="680,150 1130,150" pathLength="1"/>
+    <polyline class="rail r2" points="700,230 760,230 790,200 960,200 990,230 1130,230" pathLength="1"/>
+    
+    <polyline class="pg pu0" points="700,70 790,70 820,100 1000,100 1030,70 1130,70" pathLength="100"/><polyline class="pl pu0" points="700,70 790,70 820,100 1000,100 1030,70 1130,70" pathLength="100"/>
+    <polyline class="pg pu1" points="680,150 1130,150" pathLength="100"/><polyline class="pl pu1" points="680,150 1130,150" pathLength="100"/>
+    <polyline class="pg pu2" points="700,230 760,230 790,200 960,200 990,230 1130,230" pathLength="100"/><polyline class="pl pu2" points="700,230 760,230 790,200 960,200 990,230 1130,230" pathLength="100"/>
+    
+    <g class="nd" style="animation-delay:2.40s"><circle class="ring rg0" cx="1130" cy="70" r="13"/><circle class="core cr0" cx="1130" cy="70" r="7"/></g>
+    <g class="nd" style="animation-delay:2.12s"><circle class="ring rg1" cx="1000" cy="100" r="13"/><circle class="core cr1" cx="1000" cy="100" r="7"/></g>
+    <g class="nd" style="animation-delay:2.75s"><circle class="ring rg2" cx="1130" cy="150" r="13"/><circle class="core cr2" cx="1130" cy="150" r="7"/></g>
+    <g class="nd" style="animation-delay:3.10s"><circle class="ring rg3" cx="1130" cy="230" r="13"/><circle class="core cr3" cx="1130" cy="230" r="7"/></g>
+    <g class="nd" style="animation-delay:2.74s"><circle class="ring rg4" cx="960" cy="200" r="13"/><circle class="core cr4" cx="960" cy="200" r="7"/></g>
+    
   </g>
-  <rect x=".5" y=".5" width="1199" height="299" rx="27.5" fill="none" stroke="#e3e9eb"/>
-  <text class="sans title" x="58" y="172">Dylan Ruiz</text>
-  <text class="sans role" x="62" y="222">Líder de Transformación Digital y DPO</text>
+  <rect x=".5" y=".5" width="1199" height="299" rx="27.5" fill="none" stroke="#dbe5e8"/>
+  <text class="sans kicker" x="72" y="82">OT / IT · TRANSFORMACIÓN DIGITAL · PROTECCIÓN DE DATOS</text>
+  <text class="sans name" x="68" y="164">Dylan Ruiz</text>
+  <g clip-path="url(#tc)"><text class="mono role" x="70" y="214" textLength="660" lengthAdjust="spacing">Líder de Transformación Digital y DPO</text></g>
+  <rect class="caret" x="732" y="186" width="3" height="32"/>
 </svg>
