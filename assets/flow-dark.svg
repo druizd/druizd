@@ -13,25 +13,25 @@
     .bloom { fill: none; stroke: #8fdcf0; stroke-width: 2; opacity: 0; transform-box: fill-box; transform-origin: center; }
     .wall { stroke: rgba(143,220,240,0.30); stroke-width: 12; }
     .bore { stroke: #03283a; stroke-width: 8; }
-    .pfill { stroke: #3fa3c4; stroke-opacity: .38; stroke-width: 8; stroke-dasharray: 1; stroke-dashoffset: 0; }
+    .pfill { stroke: #3fa3c4; stroke-opacity: .38; stroke-width: 8; stroke-dasharray: 200; stroke-dashoffset: 0; }
     .pdash { stroke: #8fdcf0; stroke-opacity: .85; stroke-width: 2.5; stroke-linecap: round; stroke-dasharray: 5 11; }
     .arrow { fill: #8fdcf0; }
     .rg { fill: none; stroke: #3fa3c4; }
     .rg1 { opacity: .7; } .rg3 { opacity: 1; }
     .res { fill: url(#rs); } .pro { fill: url(#rs); opacity: .8; }
     @keyframes ic0{from{color:#5f8e9e}to{color:#6fb2c9}}@keyframes tt0{from{fill:#7da6b4}to{fill:#f2fafc}}@keyframes cp0{from{opacity:.5}to{opacity:1}}@keyframes bd0{from{stroke:rgba(143,220,240,0.12)}to{stroke:rgba(143,220,240,0.40)}}
-    @keyframes fillp0{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes arr0{from{fill:rgba(143,220,240,0.30)}to{fill:#8fdcf0}}
+    @keyframes fillp0{from{stroke-dashoffset:200}to{stroke-dashoffset:0}}@keyframes arr0{from{fill:rgba(143,220,240,0.30)}to{fill:#8fdcf0}}
     @keyframes ic1{from{color:#5f8e9e}to{color:#8fdcf0}}@keyframes tt1{from{fill:#7da6b4}to{fill:#6fd0ea}}@keyframes cp1{from{opacity:.5}to{opacity:1}}@keyframes bd1{from{stroke:rgba(143,220,240,0.12)}to{stroke:#3fa3c4}}
-    @keyframes fillp1{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes arr1{from{fill:rgba(143,220,240,0.30)}to{fill:#8fdcf0}}
+    @keyframes fillp1{from{stroke-dashoffset:200}to{stroke-dashoffset:0}}@keyframes arr1{from{fill:rgba(143,220,240,0.30)}to{fill:#8fdcf0}}
     @keyframes ic2{from{color:#5f8e9e}to{color:#6fb2c9}}@keyframes tt2{from{fill:#7da6b4}to{fill:#f2fafc}}@keyframes cp2{from{opacity:.5}to{opacity:1}}@keyframes bd2{from{stroke:rgba(143,220,240,0.12)}to{stroke:rgba(143,220,240,0.40)}}
-    @keyframes fillp2{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes arr2{from{fill:rgba(143,220,240,0.30)}to{fill:#8fdcf0}}
+    @keyframes fillp2{from{stroke-dashoffset:200}to{stroke-dashoffset:0}}@keyframes arr2{from{fill:rgba(143,220,240,0.30)}to{fill:#8fdcf0}}
     @keyframes ic3{from{color:#5f8e9e}to{color:#8fdcf0}}@keyframes tt3{from{fill:#7da6b4}to{fill:#8fdcf0}}@keyframes cp3{from{opacity:.5}to{opacity:1}}@keyframes bd3{from{stroke:rgba(143,220,240,0.12)}to{stroke:#3fa3c4}}
     @media (prefers-reduced-motion: no-preference) {
       .ic0{animation:ic0 .7s cubic-bezier(0.22, 1, 0.36, 1) 0.6s both}.tt0{animation:tt0 .7s cubic-bezier(0.22, 1, 0.36, 1) 0.6s both}.cp0{animation:cp0 .7s cubic-bezier(0.22, 1, 0.36, 1) 0.6s both}.bd0{animation:bd0 .7s cubic-bezier(0.22, 1, 0.36, 1) 0.6s both}.ld0{animation:ledon .5s ease 0.6s both}.lr0{animation:bloom .9s ease-out 0.6s both}
       .pf0{animation:fillp0 0.9s cubic-bezier(.45,0,.2,1) 1s both}.pa0{animation:arr0 .5s ease 1.7s both}.pd0{animation:fade 1s ease 1.9s both,flow 2.6s linear 1.9s infinite}
       .ic1{animation:ic1 .7s cubic-bezier(0.22, 1, 0.36, 1) 1.9s both}.tt1{animation:tt1 .7s cubic-bezier(0.22, 1, 0.36, 1) 1.9s both}.cp1{animation:cp1 .7s cubic-bezier(0.22, 1, 0.36, 1) 1.9s both}.bd1{animation:bd1 .7s cubic-bezier(0.22, 1, 0.36, 1) 1.9s both}.ld1{animation:ledon .5s ease 1.9s both}.lr1{animation:bloom .9s ease-out 1.9s both}
       .rg1{animation:rgin 1s ease-out 1.9s both}
-      .pro{animation:fade 1.2s ease 1.9s both}
+      .pro{animation:rgin 1.2s ease 1.9s both}
       .pf1{animation:fillp1 0.9s cubic-bezier(.45,0,.2,1) 2.3s both}.pa1{animation:arr1 .5s ease 2.9999999999999996s both}.pd1{animation:fade 1s ease 3.1999999999999997s both,flow 2.6s linear 3.1999999999999997s infinite}
       .ic2{animation:ic2 .7s cubic-bezier(0.22, 1, 0.36, 1) 3.2s both}.tt2{animation:tt2 .7s cubic-bezier(0.22, 1, 0.36, 1) 3.2s both}.cp2{animation:cp2 .7s cubic-bezier(0.22, 1, 0.36, 1) 3.2s both}.bd2{animation:bd2 .7s cubic-bezier(0.22, 1, 0.36, 1) 3.2s both}.ld2{animation:ledon .5s ease 3.2s both}.lr2{animation:bloom .9s ease-out 3.2s both}
       .pf2{animation:fillp2 0.9s cubic-bezier(.45,0,.2,1) 3.6s both}.pa2{animation:arr2 .5s ease 4.3s both}.pd2{animation:fade 1s ease 4.5s both,flow 2.6s linear 4.5s infinite}
@@ -56,9 +56,9 @@
     <rect width="1200" height="260" fill="url(#gp)"/>
     <circle class="pro" cx="450" cy="72" r="100"/>
     <circle class="res" cx="1050" cy="72" r="140"/>
-    <line class="wall" x1="196" y1="72" x2="388" y2="72"/><line class="bore" x1="196" y1="72" x2="388" y2="72"/><line class="pfill pf0" x1="196" y1="72" x2="388" y2="72" pathLength="1"/><line class="pdash pd0" x1="202" y1="72" x2="384" y2="72"/><path class="arrow pa0" d="M387 65L398 72L387 79Z"/>
-    <line class="wall" x1="500" y1="72" x2="692" y2="72"/><line class="bore" x1="500" y1="72" x2="692" y2="72"/><line class="pfill pf1" x1="500" y1="72" x2="692" y2="72" pathLength="1"/><line class="pdash pd1" x1="506" y1="72" x2="688" y2="72"/><path class="arrow pa1" d="M691 65L702 72L691 79Z"/>
-    <line class="wall" x1="796" y1="72" x2="980" y2="72"/><line class="bore" x1="796" y1="72" x2="980" y2="72"/><line class="pfill pf2" x1="796" y1="72" x2="980" y2="72" pathLength="1"/><line class="pdash pd2" x1="802" y1="72" x2="976" y2="72"/><path class="arrow pa2" d="M979 65L990 72L979 79Z"/>
+    <line class="wall" x1="196" y1="72" x2="388" y2="72"/><line class="bore" x1="196" y1="72" x2="388" y2="72"/><line class="pfill pf0" x1="196" y1="72" x2="388" y2="72"/><line class="pdash pd0" x1="202" y1="72" x2="384" y2="72"/><path class="arrow pa0" d="M387 65L398 72L387 79Z"/>
+    <line class="wall" x1="500" y1="72" x2="692" y2="72"/><line class="bore" x1="500" y1="72" x2="692" y2="72"/><line class="pfill pf1" x1="500" y1="72" x2="692" y2="72"/><line class="pdash pd1" x1="506" y1="72" x2="688" y2="72"/><path class="arrow pa1" d="M691 65L702 72L691 79Z"/>
+    <line class="wall" x1="796" y1="72" x2="980" y2="72"/><line class="bore" x1="796" y1="72" x2="980" y2="72"/><line class="pfill pf2" x1="796" y1="72" x2="980" y2="72"/><line class="pdash pd2" x1="802" y1="72" x2="976" y2="72"/><path class="arrow pa2" d="M979 65L990 72L979 79Z"/>
     <rect x="106" y="28" width="88" height="88" rx="14" fill="#052c3d"/>
     <rect class="bd bd0" x="106.75" y="28.75" width="86.5" height="86.5" rx="13.3" fill="none" stroke-width="1.5"/>
     <circle class="bloom lr0" cx="180" cy="42" r="4.5"/><circle class="dot ld0" cx="180" cy="42" r="4.5"/>
