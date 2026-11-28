@@ -39,6 +39,7 @@ Líder de Transformación Digital y DPO (Delegado de Protección de Datos) en Em
 ![TIA Portal](https://img.shields.io/badge/TIA%20Portal-009999?style=for-the-badge&logo=siemens&logoColor=white)
 ![PLCnext Engineer](https://img.shields.io/badge/PLCnext%20Engineer-5A9E2F?style=for-the-badge)
 ![IEC 61131-3](https://img.shields.io/badge/IEC%2061131--3-37474F?style=for-the-badge)
+![AutoCAD Electrical](https://img.shields.io/badge/AutoCAD%20Electrical-E51050?style=for-the-badge&logo=autocad&logoColor=white)
 
 **Frameworks y runtimes**
 
