@@ -15,6 +15,7 @@ Líder de Transformación Digital y DPO (Delegado de Protección de Datos) en Em
 ## En qué trabajo
 
 - Plataforma IIoT para monitorear agua, energía y procesos industriales.
+- Data lake de series de tiempo industriales en la nube.
 - Plataforma corporativa interna (intranet) donde cada área coordina y mide su operación.
 - Integraciones con el ERP de la empresa (stock, ventas y clientes).
 - E-commerce y web corporativa.
@@ -42,6 +43,7 @@ Líder de Transformación Digital y DPO (Delegado de Protección de Datos) en Em
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQL Server](assets/badges/sql-server.svg)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Parquet](https://img.shields.io/badge/Parquet-50ABF1?style=for-the-badge&logo=apacheparquet&logoColor=white)
 
 **Inteligencia artificial**
 
@@ -51,6 +53,8 @@ Líder de Transformación Digital y DPO (Delegado de Protección de Datos) en Em
 
 **Plataforma**
 
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Podman](https://img.shields.io/badge/Podman-892CA0?style=for-the-badge&logo=podman&logoColor=white)
 ![Linux Server](https://img.shields.io/badge/Linux%20Server-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![AWS](assets/badges/aws.svg)
 ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
