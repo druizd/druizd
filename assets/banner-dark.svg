@@ -1,70 +1,75 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="t">
   <title id="t">Dylan Ruiz, Líder de Transformación Digital y DPO</title>
   <style>
-    .f { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif; }
-    .kicker { font-size: 14px; font-weight: 600; letter-spacing: 3px; fill: #8fdcf0; }
-    .name { font-size: 80px; font-weight: 700; letter-spacing: -2.8px; fill: #f2fafc; }
-    .role { font-size: 28px; font-weight: 400; letter-spacing: -0.2px; fill: #a9cfdb; }
-    .glow { transform-box: fill-box; transform-origin: center; }
-    .rail { fill: none; stroke: rgba(143,220,240,0.28); stroke-width: 2; stroke-linecap: round; stroke-dasharray: 100 100; }
-    .pg, .pl { fill: none; stroke-linecap: round; stroke-dasharray: 9 200; stroke-dashoffset: 9; opacity: 0; }
-    .pg { stroke: #8fdcf0; stroke-width: 9; stroke-opacity: .25; }
-    .pl { stroke: #8fdcf0; stroke-width: 3; }
-    .core { fill: #8fdcf0; }
-    .halo { fill: none; stroke: #3fa3c4; stroke-width: 2; opacity: .5; }
-    .ring { fill: none; stroke: #8fdcf0; stroke-width: 2.5; opacity: .55; transform-box: fill-box; transform-origin: center; }
-    .nd { transform-box: fill-box; transform-origin: center; }
-    .dots { opacity: 1; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace; }
+    .lab { font-size: 14px; fill: #dff4fa; letter-spacing: 1px; }
+    .dot { fill: #8fdcf0; }
+    .bloom { fill: none; stroke: #8fdcf0; stroke-width: 2; opacity: 0; transform-box: fill-box; transform-origin: center; }
+    .title { font-size: 78px; font-weight: 700; letter-spacing: -2.6px; fill: #f2fafc; }
+    .role { font-size: 27px; font-weight: 400; letter-spacing: -0.2px; fill: #a9cfdb; }
+    .grid { stroke: rgba(143,220,240,0.055); stroke-width: 1; }
+    .hair { stroke: rgba(143,220,240,0.30); stroke-width: 1; fill: none; }
+    .brk { stroke: #8fdcf0; stroke-width: 2.5; fill: none; stroke-linecap: square; }
+    .tick { stroke: rgba(143,220,240,0.30); stroke-width: 1; }
+    .trend { fill: none; stroke: #8fdcf0; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+    .endm { fill: #8fdcf0; transform-box: fill-box; transform-origin: center; }
+    .endring { fill: none; stroke: #8fdcf0; stroke-width: 2; opacity: .55; transform-box: fill-box; transform-origin: center; }
     @media (prefers-reduced-motion: no-preference) {
-      .kicker { animation: rise 1s cubic-bezier(0.22, 1, 0.36, 1) .15s both; }
-      .name { animation: rise 1.1s cubic-bezier(0.22, 1, 0.36, 1) .3s both; }
-      .role { animation: rise 1.1s cubic-bezier(0.22, 1, 0.36, 1) .5s both; }
-      .r0 { animation: draw 1.5s cubic-bezier(0.22, 1, 0.36, 1) 0.9s both; } .r1 { animation: draw 1.5s cubic-bezier(0.22, 1, 0.36, 1) 1.1s both; } .r2 { animation: draw 1.5s cubic-bezier(0.22, 1, 0.36, 1) 1.3s both; }
-      .pg, .pl { animation: pass 1.6s linear both; }
-      .nd { animation: pop .9s cubic-bezier(0.22, 1, 0.36, 1) both; }
-      .ring { animation: bloom 1.3s ease-out both; }
+      .frame { animation: fade .9s ease .1s both; }
+      .title { animation: rise 1.1s cubic-bezier(0.22, 1, 0.36, 1) .5s both; }
+      .role { animation: rise 1.1s cubic-bezier(0.22, 1, 0.36, 1) .75s both; }
+      .rv { animation: trace 2.2s cubic-bezier(.45,0,.2,1) 2.4s both; }
+      .endm { animation: pop .8s cubic-bezier(0.22, 1, 0.36, 1) 4.5s both; }
+      .endring { animation: settle 1.1s ease-out 4.5s both; }
+      .d0 { animation: ledon .5s ease 0.9s both; }
+      .lb0 { animation: labon .5s ease 0.9s both; }
+      .b0 { animation: bloom .9s ease-out 0.9s both; }
+      .d1 { animation: ledon .5s ease 1.4s both; }
+      .lb1 { animation: labon .5s ease 1.4s both; }
+      .b1 { animation: bloom .9s ease-out 1.4s both; }
+      .d2 { animation: ledon .5s ease 1.9s both; }
+      .lb2 { animation: labon .5s ease 1.9s both; }
+      .b2 { animation: bloom .9s ease-out 1.9s both; }
     }
+    @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
     @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
-    @keyframes gfade { from { opacity: 0; } to { opacity: 1; } }
-    @keyframes draw { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+    @keyframes ledon { from { fill: rgba(143,220,240,0.22); } to { fill: #8fdcf0; } }
+    @keyframes labon { from { fill: #a9cfdb; opacity: .45; } to { fill: #dff4fa; opacity: 1; } }
+    @keyframes bloom { 0% { opacity: .8; transform: scale(1); } 100% { opacity: 0; transform: scale(2.8); } }
+    @keyframes trace { from { width: 0; } to { width: 440px; } }
     @keyframes pop { from { opacity: 0; transform: scale(.3); } to { opacity: 1; transform: scale(1); } }
-    @keyframes pass { 0% { stroke-dashoffset: 9; opacity: 0; } 8% { opacity: .95; } 92% { opacity: .95; } 100% { stroke-dashoffset: -100; opacity: 0; } }
-    @keyframes bloom { 0% { opacity: 0; transform: scale(.8); } 35% { opacity: .95; transform: scale(1.18); } 100% { opacity: .55; transform: scale(1); } }
+    @keyframes settle { 0% { opacity: 0; transform: scale(.6); } 50% { opacity: .9; transform: scale(1.25); } 100% { opacity: .55; transform: scale(1); } }
   </style>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#01141c"/><stop offset="1" stop-color="#00314a"/></linearGradient>
-    <radialGradient id="gl" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#3fa3c4" stop-opacity="0.3"/><stop offset="1" stop-color="#3fa3c4" stop-opacity="0"/></radialGradient>
-    <linearGradient id="mg" x1="0" y1="0" x2="1" y2="0"><stop offset="0.46" stop-color="#fff" stop-opacity="0"/><stop offset="0.68" stop-color="#fff" stop-opacity="1"/></linearGradient>
-    <mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="300"><rect width="1200" height="300" fill="url(#mg)"/></mask>
-    <pattern id="dp" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="rgba(143,220,240,0.10)"/></pattern>
-    <clipPath id="c"><rect width="1200" height="300" rx="32"/></clipPath>
+    <linearGradient id="ar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fdcf0" stop-opacity="0.34"/><stop offset="1" stop-color="#8fdcf0" stop-opacity="0"/></linearGradient>
+    <pattern id="gp" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="rgba(143,220,240,0.055)" stroke-width="1"/></pattern>
+    <clipPath id="c"><rect width="1200" height="300" rx="28"/></clipPath>
+    <clipPath id="rv"><rect class="rv" x="716" y="60" width="440" height="200"/></clipPath>
   </defs>
-  <rect width="1200" height="300" rx="32" fill="url(#bg)"/>
-  <g clip-path="url(#c)" aria-hidden="true">
-    <ellipse class="glow" cx="1000" cy="90" rx="420" ry="260" fill="url(#gl)"/>
-    <g mask="url(#m)">
-      <rect class="dots" width="1200" height="300" fill="url(#dp)"/>
-      <path class="rail r0" d="M600 84 C700 84 740 140 830 130 C920 120 960 56 1040 64 C1100 70 1130 96 1170 96" pathLength="100"/>
-      <path class="rail r1" d="M600 160 C700 160 760 190 840 172 C940 154 1000 124 1080 140 C1130 150 1150 170 1170 172" pathLength="100"/>
-      <path class="rail r2" d="M600 240 C740 240 790 200 910 222 C990 238 1030 254 1100 240 C1140 230 1160 214 1180 214" pathLength="100"/>
-      <path class="pg g0" d="M600 84 C700 84 740 140 830 130 C920 120 960 56 1040 64 C1100 70 1130 96 1170 96" pathLength="100" style="animation-delay:2.20s"/>
-      <path class="pl g0" d="M600 84 C700 84 740 140 830 130 C920 120 960 56 1040 64 C1100 70 1130 96 1170 96" pathLength="100" style="animation-delay:2.20s"/>
-      <path class="pg g1" d="M600 160 C700 160 760 190 840 172 C940 154 1000 124 1080 140 C1130 150 1150 170 1170 172" pathLength="100" style="animation-delay:2.45s"/>
-      <path class="pl g1" d="M600 160 C700 160 760 190 840 172 C940 154 1000 124 1080 140 C1130 150 1150 170 1170 172" pathLength="100" style="animation-delay:2.45s"/>
-      <path class="pg g2" d="M600 240 C740 240 790 200 910 222 C990 238 1030 254 1100 240 C1140 230 1160 214 1180 214" pathLength="100" style="animation-delay:2.70s"/>
-      <path class="pl g2" d="M600 240 C740 240 790 200 910 222 C990 238 1030 254 1100 240 C1140 230 1160 214 1180 214" pathLength="100" style="animation-delay:2.70s"/>
-      <g class="nd" style="animation-delay:1.30s"><circle class="ring" cx="830" cy="130" r="13" style="animation-delay:2.78s"/><circle class="halo" cx="830" cy="130" r="13"/><circle class="core" cx="830" cy="130" r="7"/></g>
-      <g class="nd" style="animation-delay:1.67s"><circle class="ring" cx="1040" cy="64" r="13" style="animation-delay:3.34s"/><circle class="halo" cx="1040" cy="64" r="13"/><circle class="core" cx="1040" cy="64" r="7"/></g>
-      <g class="nd" style="animation-delay:1.90s"><circle class="ring" cx="1170" cy="96" r="13" style="animation-delay:3.67s"/><circle class="halo" cx="1170" cy="96" r="13"/><circle class="core" cx="1170" cy="96" r="7"/></g>
-      <g class="nd" style="animation-delay:1.52s"><circle class="ring" cx="840" cy="172" r="13" style="animation-delay:3.06s"/><circle class="halo" cx="840" cy="172" r="13"/><circle class="core" cx="840" cy="172" r="7"/></g>
-      <g class="nd" style="animation-delay:1.94s"><circle class="ring" cx="1080" cy="140" r="13" style="animation-delay:3.68s"/><circle class="halo" cx="1080" cy="140" r="13"/><circle class="core" cx="1080" cy="140" r="7"/></g>
-      <g class="nd" style="animation-delay:2.10s"><circle class="ring" cx="1170" cy="172" r="13" style="animation-delay:3.92s"/><circle class="halo" cx="1170" cy="172" r="13"/><circle class="core" cx="1170" cy="172" r="7"/></g>
-      <g class="nd" style="animation-delay:1.83s"><circle class="ring" cx="910" cy="222" r="13" style="animation-delay:3.48s"/><circle class="halo" cx="910" cy="222" r="13"/><circle class="core" cx="910" cy="222" r="7"/></g>
-      <g class="nd" style="animation-delay:2.16s"><circle class="ring" cx="1100" cy="240" r="13" style="animation-delay:3.96s"/><circle class="halo" cx="1100" cy="240" r="13"/><circle class="core" cx="1100" cy="240" r="7"/></g>
-      </g>
+  <rect width="1200" height="300" rx="28" fill="url(#bg)"/>
+  <g clip-path="url(#c)" aria-hidden="true"><g class="frame">
+    <rect width="1200" height="300" fill="url(#gp)"/>
+    <path class="hair" d="M40 62H1160"/>
+    <rect class="hair" x="700" y="84" width="460" height="184" rx="10"/>
+    <path class="brk" d="M700 106V84H722M1138 84H1160V106M700 246V268H722M1138 268H1160V246"/>
+    <path class="grid" d="M716 118H1144M716 160H1144M716 202H1144"/>
+    <path class="tick" d="M716 250H1144"/>
+    <path class="tick" d="M740 250v6M796 250v6M852 250v6M908 250v6M964 250v6M1020 250v6M1076 250v6M1132 250v6"/>
+  </g></g>
+  <g aria-hidden="true">
+    <g clip-path="url(#rv)">
+      <path d="M724 214 C730.7 211.3 750.3 199.3 764 198 C777.7 196.7 791.3 210.3 806 206 C820.7 201.7 837.0 175.7 852 172 C867.0 168.3 881.0 188.0 896 184 C911.0 180.0 926.7 152.3 942 148 C957.3 143.7 972.7 162.7 988 158 C1003.3 153.3 1019.3 123.7 1034 120 C1048.7 116.3 1062.0 136.7 1076 136 C1090.0 135.3 1111.0 119.3 1118 116 L1118 250 L724 250 Z" fill="url(#ar)"/>
+      <path class="trend" d="M724 214 C730.7 211.3 750.3 199.3 764 198 C777.7 196.7 791.3 210.3 806 206 C820.7 201.7 837.0 175.7 852 172 C867.0 168.3 881.0 188.0 896 184 C911.0 180.0 926.7 152.3 942 148 C957.3 143.7 972.7 162.7 988 158 C1003.3 153.3 1019.3 123.7 1034 120 C1048.7 116.3 1062.0 136.7 1076 136 C1090.0 135.3 1111.0 119.3 1118 116"/>
+    </g>
+    <circle class="endring" cx="1118" cy="116" r="14"/>
+    <circle class="endm" cx="1118" cy="116" r="7"/>
+    <g class="led l0"><circle class="bloom b0" cx="64" cy="40" r="5"/><circle class="dot d0" cx="64" cy="40" r="5"/><text class="mono lab lb0" x="78" y="44.5" textLength="60" lengthAdjust="spacingAndGlyphs">OT / IT</text></g>
+    <g class="led l1"><circle class="bloom b1" cx="188" cy="40" r="5"/><circle class="dot d1" cx="188" cy="40" r="5"/><text class="mono lab lb1" x="202" y="44.5" textLength="190" lengthAdjust="spacingAndGlyphs">TRANSFORMACIÓN DIGITAL</text></g>
+    <g class="led l2"><circle class="bloom b2" cx="428" cy="40" r="5"/><circle class="dot d2" cx="428" cy="40" r="5"/><text class="mono lab lb2" x="442" y="44.5" textLength="164" lengthAdjust="spacingAndGlyphs">PROTECCIÓN DE DATOS</text></g>
   </g>
-  <rect x=".5" y=".5" width="1199" height="299" rx="31.5" fill="none" stroke="rgba(143,220,240,0.18)"/>
-  <text class="f kicker" x="80" y="104">OT / IT · TRANSFORMACIÓN DIGITAL · PROTECCIÓN DE DATOS</text>
-  <text class="f name" x="76" y="186">Dylan Ruiz</text>
-  <text class="f role" x="80" y="236">Líder de Transformación Digital y DPO</text>
+  <rect x=".5" y=".5" width="1199" height="299" rx="27.5" fill="none" stroke="rgba(143,220,240,0.18)"/>
+  <text class="sans title" x="58" y="172">Dylan Ruiz</text>
+  <text class="sans role" x="62" y="222">Líder de Transformación Digital y DPO</text>
 </svg>
