@@ -12,6 +12,10 @@ Líder de Transformación Digital y DPO (Delegado de Protección de Datos) en Em
 
 <a href="https://www.linkedin.com/in/dpr-maverick/"><img alt="Perfil de LinkedIn de Dylan Ruiz" src="https://img.shields.io/badge/LinkedIn-dpr--maverick-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 
+## Enfoque: Outcome as a Service (OaaS)
+
+Un cliente industrial no necesita sensores, servidores ni software: necesita un resultado. Con OaaS, la tecnología pasa a ser el medio, y lo que se entrega y se mide es el resultado del proceso.
+
 ## En qué trabajo
 
 - Plataforma IIoT para monitorear agua, energía y procesos industriales.
