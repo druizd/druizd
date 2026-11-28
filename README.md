@@ -54,9 +54,9 @@ Líder de Transformación Digital y DPO (Delegado de Protección de Datos) en Em
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/druizd/druizd/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/druizd/druizd/output/github-snake.svg">
-  <img alt="Animación de la gráfica de contribuciones de GitHub de druizd" src="https://raw.githubusercontent.com/druizd/druizd/output/github-snake.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/flow-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/flow-light.svg">
+  <img alt="Flujo de trabajo en tres etapas: capturar datos de sensores y sistemas, proteger con privacidad y seguridad desde el diseño, y decidir con información útil para cada área" src="assets/flow-light.svg" width="100%">
 </picture>
 
 </div>
