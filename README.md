@@ -19,7 +19,7 @@ Líder de Transformación Digital y DPO (Delegado de Protección de Datos) en Em
 - Plataforma corporativa interna (intranet) donde cada área coordina y mide su operación.
 - Integraciones con el ERP de la empresa (stock, ventas y clientes).
 - E-commerce y web corporativa.
-- Desarrollo asistido por agentes de IA con memoria compartida de equipo, y soluciones RAG en desarrollo.
+- Desarrollo asistido por agentes de IA con memoria compartida de equipo, y soluciones RAG.
 
 ## Stack
 
@@ -49,7 +49,7 @@ Líder de Transformación Digital y DPO (Delegado de Protección de Datos) en Em
 
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
 ![Engram](https://img.shields.io/badge/Engram-5B4B8A?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-en%20desarrollo-0F766E?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-0F766E?style=for-the-badge)
 
 **Plataforma**
 
