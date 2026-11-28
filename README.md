@@ -8,15 +8,27 @@
 
 </div>
 
-Líder de Transformación Digital y DPO (Delegado de Protección de Datos) en Emeltec. Trabajo en la integración de datos industriales (IIoT) y en la protección de la privacidad de la información.
+<p align="center">Líder de Transformación Digital y DPO (Delegado de Protección de Datos) en Emeltec. Trabajo en la integración de datos industriales (IIoT) y en la protección de la privacidad de la información.</p>
 
-<a href="https://www.linkedin.com/in/dpr-maverick/"><img alt="Perfil de LinkedIn de Dylan Ruiz" src="https://img.shields.io/badge/LinkedIn-dpr--maverick-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/dpr-maverick/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/linkedin-light.svg">
+      <img alt="Perfil de LinkedIn de Dylan Ruiz" src="assets/linkedin-light.svg" width="168" height="48">
+    </picture>
+  </a>
+</p>
 
-## Enfoque: Outcome as a Service (OaaS)
+<br>
 
-Un cliente industrial no necesita sensores, servidores ni software: necesita un resultado. Con OaaS, la tecnología pasa a ser el medio, y lo que se entrega y se mide es el resultado del proceso.
+<h2 align="center">Enfoque: Outcome as a Service (OaaS)</h2>
 
-## En qué trabajo
+<p align="center"><strong>Un cliente industrial no necesita sensores, servidores ni software: necesita un resultado.</strong><br>Con OaaS, la tecnología pasa a ser el medio, y lo que se entrega y se mide es el resultado del proceso.</p>
+
+<br>
+
+<h2 align="center">En qué trabajo</h2>
 
 - Plataforma IIoT para monitorear agua, energía y procesos industriales.
 - Data lake de series de tiempo industriales en la nube.
@@ -26,64 +38,176 @@ Un cliente industrial no necesita sensores, servidores ni software: necesita un 
 - E-commerce y web corporativa.
 - Desarrollo asistido por agentes de IA y soluciones RAG.
 
-## Stack
+<br>
 
-**Lenguajes**
+<h2 align="center">Stack</h2>
 
-<p>
-  <img src="assets/stack/go.svg" alt="Go" width="92">
-  <img src="assets/stack/rust.svg" alt="Rust" width="92">
-  <img src="assets/stack/python.svg" alt="Python" width="92">
-  <img src="assets/stack/typescript.svg" alt="TypeScript" width="92">
-  <img src="assets/stack/javascript.svg" alt="JavaScript" width="92">
-  <img src="assets/stack/shell.svg" alt="Shell" width="92">
+<p align="center"><sub>Lenguajes</sub></p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/go-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/go-light.svg">
+    <img src="assets/stack/go-light.svg" alt="Go" width="92">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/rust-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/rust-light.svg">
+    <img src="assets/stack/rust-light.svg" alt="Rust" width="92">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/python-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/python-light.svg">
+    <img src="assets/stack/python-light.svg" alt="Python" width="92">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/typescript-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/typescript-light.svg">
+    <img src="assets/stack/typescript-light.svg" alt="TypeScript" width="92">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/javascript-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/javascript-light.svg">
+    <img src="assets/stack/javascript-light.svg" alt="JavaScript" width="92">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/shell-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/shell-light.svg">
+    <img src="assets/stack/shell-light.svg" alt="Shell" width="92">
+  </picture>
 </p>
 
-**Automatización industrial**
+<p align="center"><sub>Automatización industrial</sub></p>
 
-<p>
-  <img src="assets/stack/codesys.svg" alt="CODESYS" width="92">
-  <img src="assets/stack/tia-portal.svg" alt="TIA Portal" width="92">
-  <img src="assets/stack/plcnext-engineer.svg" alt="PLCnext Engineer" width="92">
-  <img src="assets/stack/iec-61131-3.svg" alt="IEC 61131-3" width="92">
-  <img src="assets/stack/autocad-electrical.svg" alt="AutoCAD Electrical" width="92">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/codesys-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/codesys-light.svg">
+    <img src="assets/stack/codesys-light.svg" alt="CODESYS" width="92">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/tia-portal-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/tia-portal-light.svg">
+    <img src="assets/stack/tia-portal-light.svg" alt="TIA Portal" width="92">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/plcnext-engineer-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/plcnext-engineer-light.svg">
+    <img src="assets/stack/plcnext-engineer-light.svg" alt="PLCnext Engineer" width="92">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/iec-61131-3-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/iec-61131-3-light.svg">
+    <img src="assets/stack/iec-61131-3-light.svg" alt="IEC 61131-3" width="92">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/autocad-electrical-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/autocad-electrical-light.svg">
+    <img src="assets/stack/autocad-electrical-light.svg" alt="AutoCAD Electrical" width="92">
+  </picture>
 </p>
 
-**Frameworks y runtimes**
+<p align="center"><sub>Frameworks y runtimes</sub></p>
 
-<p>
-  <img src="assets/stack/angular.svg" alt="Angular" width="92">
-  <img src="assets/stack/nodejs.svg" alt="Node.js" width="92">
-  <img src="assets/stack/nextjs.svg" alt="Next.js" width="92">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/angular-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/angular-light.svg">
+    <img src="assets/stack/angular-light.svg" alt="Angular" width="92">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/nodejs-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/nodejs-light.svg">
+    <img src="assets/stack/nodejs-light.svg" alt="Node.js" width="92">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/nextjs-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/nextjs-light.svg">
+    <img src="assets/stack/nextjs-light.svg" alt="Next.js" width="92">
+  </picture>
 </p>
 
-**Datos**
+<p align="center"><sub>Datos</sub></p>
 
-<p>
-  <img src="assets/stack/postgresql.svg" alt="PostgreSQL" width="92">
-  <img src="assets/stack/sql-server.svg" alt="SQL Server" width="92">
-  <img src="assets/stack/sqlite.svg" alt="SQLite" width="92">
-  <img src="assets/stack/parquet.svg" alt="Parquet" width="92">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/postgresql-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/postgresql-light.svg">
+    <img src="assets/stack/postgresql-light.svg" alt="PostgreSQL" width="92">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/sql-server-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/sql-server-light.svg">
+    <img src="assets/stack/sql-server-light.svg" alt="SQL Server" width="92">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/sqlite-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/sqlite-light.svg">
+    <img src="assets/stack/sqlite-light.svg" alt="SQLite" width="92">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/parquet-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/parquet-light.svg">
+    <img src="assets/stack/parquet-light.svg" alt="Parquet" width="92">
+  </picture>
 </p>
 
-**Inteligencia artificial**
+<p align="center"><sub>Inteligencia artificial</sub></p>
 
-<p>
-  <img src="assets/stack/claude-code.svg" alt="Claude Code" width="92">
-  <img src="assets/stack/rag.svg" alt="RAG" width="92">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/claude-code-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/claude-code-light.svg">
+    <img src="assets/stack/claude-code-light.svg" alt="Claude Code" width="92">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/kimi-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/kimi-light.svg">
+    <img src="assets/stack/kimi-light.svg" alt="Kimi" width="92">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/rag-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/rag-light.svg">
+    <img src="assets/stack/rag-light.svg" alt="RAG" width="92">
+  </picture>
 </p>
 
-**Plataforma**
+<p align="center"><sub>Plataforma</sub></p>
 
-<p>
-  <img src="assets/stack/podman.svg" alt="Podman" width="92">
-  <img src="assets/stack/linux-server.svg" alt="Linux Server" width="92">
-  <img src="assets/stack/aws.svg" alt="AWS" width="92">
-  <img src="assets/stack/google-cloud.svg" alt="Google Cloud" width="92">
-  <img src="assets/stack/azure.svg" alt="Azure" width="92">
-  <img src="assets/stack/windows-server.svg" alt="Windows Server" width="92">
-  <img src="assets/stack/shopify.svg" alt="Shopify" width="92">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/podman-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/podman-light.svg">
+    <img src="assets/stack/podman-light.svg" alt="Podman" width="92">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/linux-server-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/linux-server-light.svg">
+    <img src="assets/stack/linux-server-light.svg" alt="Linux Server" width="92">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/google-cloud-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/google-cloud-light.svg">
+    <img src="assets/stack/google-cloud-light.svg" alt="Google Cloud" width="92">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/azure-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/azure-light.svg">
+    <img src="assets/stack/azure-light.svg" alt="Azure" width="92">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/windows-server-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/windows-server-light.svg">
+    <img src="assets/stack/windows-server-light.svg" alt="Windows Server" width="92">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/shopify-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/shopify-light.svg">
+    <img src="assets/stack/shopify-light.svg" alt="Shopify" width="92">
+  </picture>
 </p>
+
+<br>
 
 <div align="center">
 

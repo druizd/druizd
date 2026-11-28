@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 136" width="120" height="136" role="img" aria-label="Windows Server">
+<title>Windows Server</title>
+<rect width="120" height="136" rx="28" fill="#1d1d1f"/>
+<rect x=".5" y=".5" width="119" height="135" rx="27.5" fill="none" stroke="rgba(255,255,255,0.10)"/>
+<g transform="translate(34 18) scale(2.1667)" fill="#49b5ec"><path d="M0,0H11.377V11.372H0ZM12.623,0H24V11.372H12.623ZM0,12.623H11.377V24H0Zm12.623,0H24V24H12.623"/></g>
+<g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="500" letter-spacing="-0.2" fill="#f5f5f7" text-anchor="middle"><text x="60" y="99">Windows</text><text x="60" y="118">Server</text></g>
+</svg>

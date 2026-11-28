@@ -1,91 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 252" width="1200" height="252" role="img" aria-labelledby="t">
-  <title id="t">Flujo de trabajo en cuatro etapas: capturar datos, protegerlos, decidir con ellos y lograr un resultado medible</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-labelledby="t">
+  <title id="t">Flujo en cuatro etapas: capturar datos, protegerlos, decidir con ellos y lograr un resultado medible</title>
   <style>
-    .sans { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
-    .ttl { font-size: 28px; font-weight: 700; fill: #0b2533; text-anchor: middle; }
-    .ttl.hot { fill: #0d9488; }
-    .cap { font-size: 18px; fill: #3d5f66; text-anchor: middle; }
-    .rail { stroke: #9cc9c5; stroke-width: 2.5; fill: none; }
-    .chev { stroke: #0d9488; stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; opacity: .8; }
-    .back { fill: #e2f1ef; stroke: #9cc9c5; stroke-width: 2; }
-    .goal { fill: #e2f1ef; stroke: #0d9488; stroke-width: 3.5; }
-    .goalfill { fill: #0d9488; opacity: .16; }
-    .ico { fill: none; stroke: #2f6f78; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
-    .gico { fill: none; stroke: #0d9488; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
-    .shield { fill: #e2f1ef; stroke: #0d9488; stroke-width: 3.5; stroke-linejoin: round; }
-    .check { fill: none; stroke: #0d9488; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
-    .halo { fill: none; stroke: #0d9488; stroke-width: 3; transform-box: fill-box; transform-origin: center; opacity: 0; animation: halo 1.6666666666666667s ease-out infinite; }
-    .pk { fill: #5f8f96; opacity: 0; animation: travel 5s linear infinite; }
-    @keyframes travel {
-      0% { transform: translateX(60px); opacity: 0; fill: #5f8f96; }
-      5% { opacity: 1; }
-      30% { fill: #5f8f96; }
-      38% { fill: #0d9488; }
-      95% { opacity: 1; }
-      100% { transform: translateX(1140px); opacity: 0; fill: #0d9488; }
-    }
-    @keyframes halo { 0% { opacity: 0; transform: scale(.92); } 44% { opacity: .75; transform: scale(1); } 100% { opacity: 0; transform: scale(1.25); } }
-    @media (prefers-reduced-motion: reduce) {
-      .pk { animation: none; opacity: 0; }
-      .halo { animation: none; opacity: 0; }
+    .f { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .ttl { font-size: 26px; font-weight: 600; letter-spacing: -0.4px; text-anchor: middle; fill: #1d1d1f; }
+    .tt3 { fill: #0071e3; }
+    .cap { font-size: 17px; text-anchor: middle; fill: #6e6e73; }
+    .ico { fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; color: #0071e3; }
+    .track { stroke: rgba(0,0,0,0.12); stroke-width: 3; }
+    .seg { stroke: #0071e3; stroke-width: 3; stroke-dasharray: 1; stroke-dashoffset: 0; }
+    @keyframes ic0{0%,6.25%{color:#6e6e73}13.54%,85.42%{color:#0071e3}93.75%,100%{color:#6e6e73}}
+    @keyframes tt0{0%,6.25%{fill:#6e6e73}13.54%,85.42%{fill:#1d1d1f}93.75%,100%{fill:#6e6e73}}
+    @keyframes cp0{0%,6.25%{opacity:.55}13.54%,85.42%{opacity:1}93.75%,100%{opacity:.55}}
+    @keyframes ic1{0%,26.04%{color:#6e6e73}33.33%,85.42%{color:#0071e3}93.75%,100%{color:#6e6e73}}
+    @keyframes tt1{0%,26.04%{fill:#6e6e73}33.33%,85.42%{fill:#1d1d1f}93.75%,100%{fill:#6e6e73}}
+    @keyframes cp1{0%,26.04%{opacity:.55}33.33%,85.42%{opacity:1}93.75%,100%{opacity:.55}}
+    @keyframes ic2{0%,45.83%{color:#6e6e73}53.13%,85.42%{color:#0071e3}93.75%,100%{color:#6e6e73}}
+    @keyframes tt2{0%,45.83%{fill:#6e6e73}53.13%,85.42%{fill:#1d1d1f}93.75%,100%{fill:#6e6e73}}
+    @keyframes cp2{0%,45.83%{opacity:.55}53.13%,85.42%{opacity:1}93.75%,100%{opacity:.55}}
+    @keyframes ic3{0%,65.63%{color:#6e6e73}72.92%,85.42%{color:#0071e3}93.75%,100%{color:#6e6e73}}
+    @keyframes tt3{0%,65.63%{fill:#6e6e73}72.92%,85.42%{fill:#0071e3}93.75%,100%{fill:#6e6e73}}
+    @keyframes cp3{0%,65.63%{opacity:.55}72.92%,85.42%{opacity:1}93.75%,100%{opacity:.55}}
+    @keyframes rim{0%,65.63%{opacity:0}75.00%,85.42%{opacity:1}93.75%,100%{opacity:0}}
+    @keyframes sg0{0%,13.54%{stroke-dashoffset:1;opacity:1}25.00%,85.42%{stroke-dashoffset:0;opacity:1}90.63%{stroke-dashoffset:0;opacity:0}90.73%,100%{stroke-dashoffset:1;opacity:0}}
+    @keyframes sg1{0%,33.33%{stroke-dashoffset:1;opacity:1}44.79%,85.42%{stroke-dashoffset:0;opacity:1}90.63%{stroke-dashoffset:0;opacity:0}90.73%,100%{stroke-dashoffset:1;opacity:0}}
+    @keyframes sg2{0%,53.13%{stroke-dashoffset:1;opacity:1}64.58%,85.42%{stroke-dashoffset:0;opacity:1}90.63%{stroke-dashoffset:0;opacity:0}90.73%,100%{stroke-dashoffset:1;opacity:0}}
+    @media (prefers-reduced-motion: no-preference) {
+    .ic0{animation:ic0 9.6s cubic-bezier(0.22, 1, 0.36, 1) infinite}.tt0{animation:tt0 9.6s cubic-bezier(0.22, 1, 0.36, 1) infinite}.cp0{animation:cp0 9.6s cubic-bezier(0.22, 1, 0.36, 1) infinite}
+    .ic1{animation:ic1 9.6s cubic-bezier(0.22, 1, 0.36, 1) infinite}.tt1{animation:tt1 9.6s cubic-bezier(0.22, 1, 0.36, 1) infinite}.cp1{animation:cp1 9.6s cubic-bezier(0.22, 1, 0.36, 1) infinite}
+    .ic2{animation:ic2 9.6s cubic-bezier(0.22, 1, 0.36, 1) infinite}.tt2{animation:tt2 9.6s cubic-bezier(0.22, 1, 0.36, 1) infinite}.cp2{animation:cp2 9.6s cubic-bezier(0.22, 1, 0.36, 1) infinite}
+    .ic3{animation:ic3 9.6s cubic-bezier(0.22, 1, 0.36, 1) infinite}.tt3{animation:tt3 9.6s cubic-bezier(0.22, 1, 0.36, 1) infinite}.cp3{animation:cp3 9.6s cubic-bezier(0.22, 1, 0.36, 1) infinite}
+    .rim{animation:rim 9.6s cubic-bezier(0.22, 1, 0.36, 1) infinite}
+    .sg0{animation:sg0 9.6s cubic-bezier(.65,0,.35,1) infinite}
+    .sg1{animation:sg1 9.6s cubic-bezier(.65,0,.35,1) infinite}
+    .sg2{animation:sg2 9.6s cubic-bezier(.65,0,.35,1) infinite}
     }
   </style>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#f3f9f8"/>
-      <stop offset="1" stop-color="#e2f1ef"/>
-    </linearGradient>
-  </defs>
-  <rect width="1200" height="252" rx="14" fill="url(#bg)"/>
+  <rect width="1200" height="260" rx="32" fill="#f5f5f7"/>
+  <rect x=".5" y=".5" width="1199" height="259" rx="31.5" fill="none" stroke="rgba(0,0,0,0.08)"/>
   <g aria-hidden="true">
-    <line class="rail" x1="60" y1="70" x2="1140" y2="70"/>
-    <path class="chev" d="M292 61 L302 70 L292 79"/>
-    <path class="chev" d="M592 61 L602 70 L592 79"/>
-    <path class="chev" d="M892 61 L902 70 L892 79"/>
-
-    <circle class="back" cx="150" cy="70" r="44"/>
-    <g class="ico" transform="translate(-45,0)">
-      <circle cx="184" cy="70" r="5" fill="#2f6f78"/>
-      <path d="M193 59.3 A14 14 0 0 1 193 80.7"/>
-      <path d="M200.7 50.1 A26 26 0 0 1 200.7 89.9"/>
-      <path d="M208.4 40.9 A38 38 0 0 1 208.4 99.1"/>
+    <rect x="106" y="28" width="88" height="88" rx="26" fill="#ffffff"/>
+    <rect x="106.5" y="28.5" width="87" height="87" rx="25.5" fill="none" stroke="rgba(0,0,0,0.08)"/>
+    <g class="ico ic0" transform="translate(150 72)"><g transform="translate(3 0)"><circle cx="-9" cy="0" r="3" fill="currentColor" stroke="none"/><path d="M-3.2 -6.9A9 9 0 0 1 -3.2 6.9M1.3 -12.3A16 16 0 0 1 1.3 12.3M5.8 -17.6A23 23 0 0 1 5.8 17.6"/></g></g>
+    <line class="track" x1="210" y1="72" x2="390" y2="72"/>
+    <line class="seg sg0" x1="210" y1="72" x2="390" y2="72" pathLength="1"/>
+    <rect x="406" y="28" width="88" height="88" rx="26" fill="#ffffff"/>
+    <rect x="406.5" y="28.5" width="87" height="87" rx="25.5" fill="none" stroke="rgba(0,0,0,0.08)"/>
+    <g class="ico ic1" transform="translate(450 72)"><path d="M0 -21L16 -15V2C16 12 8 19 0 22C-8 19 -16 12 -16 2V-15Z"/><path d="M-7 2L-2 7L8 -6"/></g>
+    <line class="track" x1="510" y1="72" x2="690" y2="72"/>
+    <line class="seg sg1" x1="510" y1="72" x2="690" y2="72" pathLength="1"/>
+    <rect x="706" y="28" width="88" height="88" rx="26" fill="#ffffff"/>
+    <rect x="706.5" y="28.5" width="87" height="87" rx="25.5" fill="none" stroke="rgba(0,0,0,0.08)"/>
+    <g class="ico ic2" transform="translate(750 72)"><rect x="-16" y="4" width="9" height="14" rx="2"/><rect x="-4.5" y="-4" width="9" height="22" rx="2"/><rect x="7" y="-14" width="9" height="32" rx="2"/></g>
+    <line class="track" x1="810" y1="72" x2="990" y2="72"/>
+    <line class="seg sg2" x1="810" y1="72" x2="990" y2="72" pathLength="1"/>
+    <rect x="1006" y="28" width="88" height="88" rx="26" fill="#ffffff"/>
+    <rect x="1006.5" y="28.5" width="87" height="87" rx="25.5" fill="none" stroke="rgba(0,0,0,0.08)"/>
+    <rect class="rim" x="1006.75" y="28.75" width="86.5" height="86.5" rx="25.3" fill="#0071e3" fill-opacity=".12" stroke="#0071e3" stroke-width="1.5"/>
+    <g class="ico ic3" transform="translate(1050 72)"><circle r="21"/><circle r="11"/><circle r="2.5" fill="currentColor" stroke="none"/></g>
     </g>
-
-    <circle class="halo" cx="450" cy="72" r="54" style="animation-delay:-0.594s"/>
-    <path class="shield" d="M450 32 L482 44 V72 C482 91 468 102 450 108 C432 102 418 91 418 72 V44 Z"/>
-    <path class="check" d="M435 72 L446 83 L466 60"/>
-
-    <circle class="back" cx="750" cy="70" r="44"/>
-    <g class="ico">
-      <path d="M724 98 H776"/>
-      <rect x="726" y="78" width="12" height="20" rx="2"/>
-      <rect x="744" y="62" width="12" height="36" rx="2"/>
-      <rect x="762" y="44" width="12" height="54" rx="2"/>
-    </g>
-
-    <circle class="halo" cx="1050" cy="70" r="58" style="animation-delay:-1.150s"/>
-    <circle class="goal" cx="1050" cy="70" r="50"/>
-    <circle class="goalfill" cx="1050" cy="70" r="50"/>
-    <g class="gico">
-      <circle cx="1050" cy="70" r="30"/>
-      <circle cx="1050" cy="70" r="16"/>
-      <circle cx="1050" cy="70" r="4" fill="#0d9488"/>
-    </g>
-
-    <circle class="pk" cx="0" cy="70" r="6" style="animation-delay:0.000s"/>
-    <circle class="pk" cx="0" cy="70" r="6" style="animation-delay:-1.667s"/>
-    <circle class="pk" cx="0" cy="70" r="6" style="animation-delay:-3.333s"/>
-  </g>
-  <text class="sans ttl" x="150" y="165">Capturar</text>
-  <text class="sans cap" x="150" y="200">Datos de sensores</text>
-  <text class="sans cap" x="150" y="226">y sistemas</text>
-  <text class="sans ttl" x="450" y="165">Proteger</text>
-  <text class="sans cap" x="450" y="200">Privacidad y seguridad</text>
-  <text class="sans cap" x="450" y="226">desde el diseño</text>
-  <text class="sans ttl" x="750" y="165">Decidir</text>
-  <text class="sans cap" x="750" y="200">Información útil</text>
-  <text class="sans cap" x="750" y="226">para cada área</text>
-  <text class="sans ttl hot" x="1050" y="165">Resultado</text>
-  <text class="sans cap" x="1050" y="200">Un resultado medible</text>
-  <text class="sans cap" x="1050" y="226">para el cliente</text>
-</svg>
+  <text class="f ttl tt0" x="150" y="170">Capturar</text>
+  <text class="f cap cp0" x="150" y="202">Datos de sensores</text>
+  <text class="f cap cp0" x="150" y="226">y sistemas</text>
+  <text class="f ttl tt1" x="450" y="170">Proteger</text>
+  <text class="f cap cp1" x="450" y="202">Privacidad y seguridad</text>
+  <text class="f cap cp1" x="450" y="226">desde el diseño</text>
+  <text class="f ttl tt2" x="750" y="170">Decidir</text>
+  <text class="f cap cp2" x="750" y="202">Información útil</text>
+  <text class="f cap cp2" x="750" y="226">para cada área</text>
+  <text class="f ttl tt3" x="1050" y="170">Resultado</text>
+  <text class="f cap cp3" x="1050" y="202">Un resultado medible</text>
+  <text class="f cap cp3" x="1050" y="226">para el cliente</text>
+  </svg>
