@@ -22,18 +22,6 @@
 
 <br>
 
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/oaas-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/oaas-light.svg">
-  <img alt="Enfoque: Outcome as a Service (OaaS)" src="assets/oaas-light.svg" width="100%">
-</picture>
-
-</div>
-
-<br>
-
 <h2 align="center">En qué trabajo</h2>
 
 - Plataforma IIoT para monitorear agua, energía y procesos industriales.
