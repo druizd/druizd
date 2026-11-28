@@ -7,33 +7,29 @@
     .role { font-size: 28px; font-weight: 400; letter-spacing: -0.2px; fill: #4b5b61; }
     .glow { transform-box: fill-box; transform-origin: center; }
     .rail { fill: none; stroke: rgba(0,95,127,0.30); stroke-width: 2; stroke-linecap: round; stroke-dasharray: 100 100; }
-    .pg, .pl { fill: none; stroke-linecap: round; stroke-dasharray: 9 41; opacity: 0; }
+    .pg, .pl { fill: none; stroke-linecap: round; stroke-dasharray: 9 200; stroke-dashoffset: 9; opacity: 0; }
     .pg { stroke: #3fa3c4; stroke-width: 9; stroke-opacity: .25; }
     .pl { stroke: #3fa3c4; stroke-width: 3; }
     .core { fill: #005f7f; }
     .halo { fill: none; stroke: #005f7f; stroke-width: 2; opacity: .5; }
-    .ring { fill: none; stroke: #3fa3c4; stroke-width: 3; opacity: 0; transform-box: fill-box; transform-origin: center; }
+    .ring { fill: none; stroke: #3fa3c4; stroke-width: 2.5; opacity: .55; transform-box: fill-box; transform-origin: center; }
     .nd { transform-box: fill-box; transform-origin: center; }
     .dots { opacity: 1; }
     @media (prefers-reduced-motion: no-preference) {
       .kicker { animation: rise 1s cubic-bezier(0.22, 1, 0.36, 1) .15s both; }
       .name { animation: rise 1.1s cubic-bezier(0.22, 1, 0.36, 1) .3s both; }
       .role { animation: rise 1.1s cubic-bezier(0.22, 1, 0.36, 1) .5s both; }
-      .glow { animation: drift 30s ease-in-out infinite alternate; }
-      .r0 { animation: draw 2.2s cubic-bezier(0.22, 1, 0.36, 1) 1.4s both; }
-      .r1 { animation: draw 2.2s cubic-bezier(0.22, 1, 0.36, 1) 1.8s both; }
-      .r2 { animation: draw 2.2s cubic-bezier(0.22, 1, 0.36, 1) 2.2s both; }
-      .pg, .pl { animation: flow 10s linear infinite, fadein 2s ease 3.2s both; }
+      .r0 { animation: draw 1.5s cubic-bezier(0.22, 1, 0.36, 1) 0.9s both; } .r1 { animation: draw 1.5s cubic-bezier(0.22, 1, 0.36, 1) 1.1s both; } .r2 { animation: draw 1.5s cubic-bezier(0.22, 1, 0.36, 1) 1.3s both; }
+      .pg, .pl { animation: pass 1.6s linear both; }
       .nd { animation: pop .9s cubic-bezier(0.22, 1, 0.36, 1) both; }
-      .ring { animation: bloom 10s ease-out infinite; }
+      .ring { animation: bloom 1.3s ease-out both; }
     }
     @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
-    @keyframes drift { from { transform: translateX(0) scale(1); } to { transform: translateX(-80px) scale(1.06); } }
+    @keyframes gfade { from { opacity: 0; } to { opacity: 1; } }
     @keyframes draw { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
     @keyframes pop { from { opacity: 0; transform: scale(.3); } to { opacity: 1; transform: scale(1); } }
-    @keyframes flow { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -50; } }
-    @keyframes fadein { from { opacity: 0; } to { opacity: .95; } }
-    @keyframes bloom { 0% { opacity: 0; transform: scale(.8); } 8% { opacity: .9; transform: scale(1.1); } 24% { opacity: 0; transform: scale(1.9); } 100% { opacity: 0; transform: scale(1.9); } }
+    @keyframes pass { 0% { stroke-dashoffset: 9; opacity: 0; } 8% { opacity: .95; } 92% { opacity: .95; } 100% { stroke-dashoffset: -100; opacity: 0; } }
+    @keyframes bloom { 0% { opacity: 0; transform: scale(.8); } 35% { opacity: .95; transform: scale(1.18); } 100% { opacity: .55; transform: scale(1); } }
   </style>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6fafb"/><stop offset="1" stop-color="#e3eff3"/></linearGradient>
@@ -51,20 +47,20 @@
       <path class="rail r0" d="M600 84 C700 84 740 140 830 130 C920 120 960 56 1040 64 C1100 70 1130 96 1170 96" pathLength="100"/>
       <path class="rail r1" d="M600 160 C700 160 760 190 840 172 C940 154 1000 124 1080 140 C1130 150 1150 170 1170 172" pathLength="100"/>
       <path class="rail r2" d="M600 240 C740 240 790 200 910 222 C990 238 1030 254 1100 240 C1140 230 1160 214 1180 214" pathLength="100"/>
-      <path class="pg g0" d="M600 84 C700 84 740 140 830 130 C920 120 960 56 1040 64 C1100 70 1130 96 1170 96" pathLength="100" style="animation-delay:0.0s,3.2s"/>
-      <path class="pl g0" d="M600 84 C700 84 740 140 830 130 C920 120 960 56 1040 64 C1100 70 1130 96 1170 96" pathLength="100" style="animation-delay:0.0s,3.2s"/>
-      <path class="pg g1" d="M600 160 C700 160 760 190 840 172 C940 154 1000 124 1080 140 C1130 150 1150 170 1170 172" pathLength="100" style="animation-delay:-1.7s,3.5s"/>
-      <path class="pl g1" d="M600 160 C700 160 760 190 840 172 C940 154 1000 124 1080 140 C1130 150 1150 170 1170 172" pathLength="100" style="animation-delay:-1.7s,3.5s"/>
-      <path class="pg g2" d="M600 240 C740 240 790 200 910 222 C990 238 1030 254 1100 240 C1140 230 1160 214 1180 214" pathLength="100" style="animation-delay:-3.4s,3.8000000000000003s"/>
-      <path class="pl g2" d="M600 240 C740 240 790 200 910 222 C990 238 1030 254 1100 240 C1140 230 1160 214 1180 214" pathLength="100" style="animation-delay:-3.4s,3.8000000000000003s"/>
-      <g class="nd" style="animation-delay:2.16s"><circle class="ring" cx="830" cy="130" r="13" style="animation-delay:6.17s"/><circle class="halo" cx="830" cy="130" r="13"/><circle class="core" cx="830" cy="130" r="7"/></g>
-      <g class="nd" style="animation-delay:2.68s"><circle class="ring" cx="1040" cy="64" r="13" style="animation-delay:3.67s"/><circle class="halo" cx="1040" cy="64" r="13"/><circle class="core" cx="1040" cy="64" r="7"/></g>
-      <g class="nd" style="animation-delay:3.00s"><circle class="ring" cx="1170" cy="96" r="13" style="animation-delay:8.20s"/><circle class="halo" cx="1170" cy="96" r="13"/><circle class="core" cx="1170" cy="96" r="7"/></g>
-      <g class="nd" style="animation-delay:2.58s"><circle class="ring" cx="840" cy="172" r="13" style="animation-delay:8.21s"/><circle class="halo" cx="840" cy="172" r="13"/><circle class="core" cx="840" cy="172" r="7"/></g>
-      <g class="nd" style="animation-delay:3.17s"><circle class="ring" cx="1080" cy="140" r="13" style="animation-delay:6.60s"/><circle class="halo" cx="1080" cy="140" r="13"/><circle class="core" cx="1080" cy="140" r="7"/></g>
-      <g class="nd" style="animation-delay:3.40s"><circle class="ring" cx="1170" cy="172" r="13" style="animation-delay:9.90s"/><circle class="halo" cx="1170" cy="172" r="13"/><circle class="core" cx="1170" cy="172" r="7"/></g>
-      <g class="nd" style="animation-delay:3.14s"><circle class="ring" cx="910" cy="222" r="13" style="animation-delay:2.19s"/><circle class="halo" cx="910" cy="222" r="13"/><circle class="core" cx="910" cy="222" r="7"/></g>
-      <g class="nd" style="animation-delay:3.60s"><circle class="ring" cx="1100" cy="240" r="13" style="animation-delay:8.73s"/><circle class="halo" cx="1100" cy="240" r="13"/><circle class="core" cx="1100" cy="240" r="7"/></g>
+      <path class="pg g0" d="M600 84 C700 84 740 140 830 130 C920 120 960 56 1040 64 C1100 70 1130 96 1170 96" pathLength="100" style="animation-delay:2.20s"/>
+      <path class="pl g0" d="M600 84 C700 84 740 140 830 130 C920 120 960 56 1040 64 C1100 70 1130 96 1170 96" pathLength="100" style="animation-delay:2.20s"/>
+      <path class="pg g1" d="M600 160 C700 160 760 190 840 172 C940 154 1000 124 1080 140 C1130 150 1150 170 1170 172" pathLength="100" style="animation-delay:2.45s"/>
+      <path class="pl g1" d="M600 160 C700 160 760 190 840 172 C940 154 1000 124 1080 140 C1130 150 1150 170 1170 172" pathLength="100" style="animation-delay:2.45s"/>
+      <path class="pg g2" d="M600 240 C740 240 790 200 910 222 C990 238 1030 254 1100 240 C1140 230 1160 214 1180 214" pathLength="100" style="animation-delay:2.70s"/>
+      <path class="pl g2" d="M600 240 C740 240 790 200 910 222 C990 238 1030 254 1100 240 C1140 230 1160 214 1180 214" pathLength="100" style="animation-delay:2.70s"/>
+      <g class="nd" style="animation-delay:1.30s"><circle class="ring" cx="830" cy="130" r="13" style="animation-delay:2.78s"/><circle class="halo" cx="830" cy="130" r="13"/><circle class="core" cx="830" cy="130" r="7"/></g>
+      <g class="nd" style="animation-delay:1.67s"><circle class="ring" cx="1040" cy="64" r="13" style="animation-delay:3.34s"/><circle class="halo" cx="1040" cy="64" r="13"/><circle class="core" cx="1040" cy="64" r="7"/></g>
+      <g class="nd" style="animation-delay:1.90s"><circle class="ring" cx="1170" cy="96" r="13" style="animation-delay:3.67s"/><circle class="halo" cx="1170" cy="96" r="13"/><circle class="core" cx="1170" cy="96" r="7"/></g>
+      <g class="nd" style="animation-delay:1.52s"><circle class="ring" cx="840" cy="172" r="13" style="animation-delay:3.06s"/><circle class="halo" cx="840" cy="172" r="13"/><circle class="core" cx="840" cy="172" r="7"/></g>
+      <g class="nd" style="animation-delay:1.94s"><circle class="ring" cx="1080" cy="140" r="13" style="animation-delay:3.68s"/><circle class="halo" cx="1080" cy="140" r="13"/><circle class="core" cx="1080" cy="140" r="7"/></g>
+      <g class="nd" style="animation-delay:2.10s"><circle class="ring" cx="1170" cy="172" r="13" style="animation-delay:3.92s"/><circle class="halo" cx="1170" cy="172" r="13"/><circle class="core" cx="1170" cy="172" r="7"/></g>
+      <g class="nd" style="animation-delay:1.83s"><circle class="ring" cx="910" cy="222" r="13" style="animation-delay:3.48s"/><circle class="halo" cx="910" cy="222" r="13"/><circle class="core" cx="910" cy="222" r="7"/></g>
+      <g class="nd" style="animation-delay:2.16s"><circle class="ring" cx="1100" cy="240" r="13" style="animation-delay:3.96s"/><circle class="halo" cx="1100" cy="240" r="13"/><circle class="core" cx="1100" cy="240" r="7"/></g>
       </g>
   </g>
   <rect x=".5" y=".5" width="1199" height="299" rx="31.5" fill="none" stroke="#e3e9eb"/>

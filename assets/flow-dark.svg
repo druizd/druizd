@@ -8,30 +8,31 @@
     .ico { fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; color: #3fa3c4; }
     .ic0, .ic2 { color: #6fb2c9; }
     .ic1, .ic3 { color: #8fdcf0; }
-    .ttl.big { font-size: 30px; font-weight: 700; }
+    .ttl.big { font-size: 31px; font-weight: 700; }
+    .ttl.mid { font-size: 27px; font-weight: 700; fill: #6fd0ea; }
     .rail { fill: none; stroke: rgba(143,220,240,0.28); stroke-width: 3; stroke-linecap: round; }
     .rail2 { fill: none; stroke: #8fdcf0; stroke-width: 12; stroke-opacity: .07; stroke-linecap: round; }
     .pg, .pl { fill: none; stroke-linecap: round; stroke-dasharray: 12 38; opacity: 0; }
     .pg { stroke: #8fdcf0; stroke-width: 11; stroke-opacity: .28; }
     .pl { stroke: #8fdcf0; stroke-width: 4; }
     .rg { fill: none; stroke: #3fa3c4; opacity: 0; }
-    .rg1 { opacity: .4; }
+    .rg1 { opacity: .7; }
     .rg3 { opacity: 1; }
     .res { fill: url(#rs); }
-    .pro { fill: url(#rs); opacity: .45; }
+    .pro { fill: url(#rs); opacity: .8; }
     @keyframes ic0{0%{color:#5f8e9e}13.62%,27.25%{color:#6fb2c9}45.41%,100%{color:#5f8e9e}}
     @keyframes tt0{0%{fill:#a9cfdb}13.62%,27.25%{fill:#f2fafc}45.41%,100%{fill:#a9cfdb}}
     @keyframes cp0{0%{opacity:.62}13.62%,27.25%{opacity:1}45.41%,100%{opacity:.62}}
     @keyframes rg0{0%{opacity:0}13.62%,27.25%{opacity:1}45.41%,100%{opacity:0}}
-    @keyframes ic1{0%{color:#5f8e9e}13.62%,27.25%{color:#8fdcf0}45.41%,100%{color:#5f8e9e}}
-    @keyframes tt1{0%{fill:#a9cfdb}13.62%,27.25%{fill:#f2fafc}45.41%,100%{fill:#a9cfdb}}
+    @keyframes ic1{0%{color:#8fdcf0}13.62%,27.25%{color:#8fdcf0}45.41%,100%{color:#8fdcf0}}
+    @keyframes tt1{0%{fill:#6fd0ea}13.62%,27.25%{fill:#6fd0ea}45.41%,100%{fill:#6fd0ea}}
     @keyframes cp1{0%{opacity:.62}13.62%,27.25%{opacity:1}45.41%,100%{opacity:.62}}
-    @keyframes rg1{0%{opacity:0.4}13.62%,27.25%{opacity:1}45.41%,100%{opacity:0.4}}
+    @keyframes rg1{0%{opacity:0.7}13.62%,27.25%{opacity:1}45.41%,100%{opacity:0.7}}
     @keyframes ic2{0%{color:#5f8e9e}13.62%,27.25%{color:#6fb2c9}45.41%,100%{color:#5f8e9e}}
     @keyframes tt2{0%{fill:#a9cfdb}13.62%,27.25%{fill:#f2fafc}45.41%,100%{fill:#a9cfdb}}
     @keyframes cp2{0%{opacity:.62}13.62%,27.25%{opacity:1}45.41%,100%{opacity:.62}}
     @keyframes rg2{0%{opacity:0}13.62%,27.25%{opacity:1}45.41%,100%{opacity:0}}
-    @keyframes ic3{0%{color:#5f8e9e}21.42%,42.85%{color:#8fdcf0}71.41%,100%{color:#5f8e9e}}
+    @keyframes ic3{0%{color:#8fdcf0}21.42%,42.85%{color:#8fdcf0}71.41%,100%{color:#8fdcf0}}
     @keyframes tt3{0%{fill:#a9cfdb}21.42%,42.85%{fill:#8fdcf0}71.41%,100%{fill:#a9cfdb}}
     @keyframes cp3{0%{opacity:.62}21.42%,42.85%{opacity:1}71.41%,100%{opacity:.62}}
     @keyframes rg3{0%{opacity:0.6}21.42%,42.85%{opacity:1}71.41%,100%{opacity:0.6}}
@@ -55,32 +56,32 @@
   <rect width="1200" height="260" rx="32" fill="url(#bg)"/>
   <g clip-path="url(#c)" aria-hidden="true">
     <rect width="1200" height="260" fill="url(#dp)"/>
-    <circle class="pro" cx="450" cy="72" r="80"/>
+    <circle class="pro" cx="450" cy="72" r="100"/>
     <circle class="res rs3" cx="1050" cy="72" r="140"/>
     <path class="rail2" d="M40 72 H194 C260 30 340 114 406 72 H494 C560 30 640 114 706 72 H794 C860 30 940 114 1006 72 H1160"/>
     <path class="rail" d="M40 72 H194 C260 30 340 114 406 72 H494 C560 30 640 114 706 72 H794 C860 30 940 114 1006 72 H1160" pathLength="100"/>
     <path class="pg" d="M40 72 H194 C260 30 340 114 406 72 H494 C560 30 640 114 706 72 H794 C860 30 940 114 1006 72 H1160" pathLength="100"/>
     <path class="pl" d="M40 72 H194 C260 30 340 114 406 72 H494 C560 30 640 114 706 72 H794 C860 30 940 114 1006 72 H1160" pathLength="100"/>
-    <rect class="rg rg1" x="397" y="19" width="106" height="106" rx="33" stroke-width="1.75"/>
-    <rect class="rg rg3" x="989" y="11" width="122" height="122" rx="38" stroke-width="2.5"/>
+    <rect class="rg rg1" x="395" y="17" width="110" height="110" rx="33" stroke-width="2"/>
+    <rect class="rg rg3" x="987" y="9" width="126" height="126" rx="38" stroke-width="2.5"/>
     <rect x="106" y="28" width="88" height="88" rx="26" fill="#052c3d"/>
     <rect x="106.5" y="28.5" width="87" height="87" rx="25.5" fill="none" fill-opacity="0" stroke="rgba(143,220,240,0.22)" stroke-width="1" stroke-opacity="1"/>
     <g class="ico ic0" transform="translate(150 72) scale(1)"><g transform="translate(3 0)"><circle cx="-9" cy="0" r="3" fill="currentColor" stroke="none"/><path d="M-3.2 -6.9A9 9 0 0 1 -3.2 6.9M1.3 -12.3A16 16 0 0 1 1.3 12.3M5.8 -17.6A23 23 0 0 1 5.8 17.6"/></g></g>
-    <rect x="404" y="26" width="92" height="92" rx="26" fill="#052c3d"/>
-    <rect x="404.5" y="26.5" width="91" height="91" rx="25.5" fill="#3fa3c4" fill-opacity="0.07" stroke="#3fa3c4" stroke-width="1.5" stroke-opacity="0.7"/>
-    <g class="ico ic1" transform="translate(450 72) scale(1)"><path d="M0 -21L16 -15V2C16 12 8 19 0 22C-8 19 -16 12 -16 2V-15Z"/><path d="M-7 2L-2 7L8 -6"/></g>
+    <rect x="402" y="24" width="96" height="96" rx="26" fill="#052c3d"/>
+    <rect x="402.5" y="24.5" width="95" height="95" rx="25.5" fill="#3fa3c4" fill-opacity="0.11" stroke="#3fa3c4" stroke-width="2" stroke-opacity="0.95"/>
+    <g class="ico ic1" transform="translate(450 72) scale(1.1)"><path d="M0 -21L16 -15V2C16 12 8 19 0 22C-8 19 -16 12 -16 2V-15Z"/><path d="M-7 2L-2 7L8 -6"/></g>
     <rect x="706" y="28" width="88" height="88" rx="26" fill="#052c3d"/>
     <rect x="706.5" y="28.5" width="87" height="87" rx="25.5" fill="none" fill-opacity="0" stroke="rgba(143,220,240,0.22)" stroke-width="1" stroke-opacity="1"/>
     <g class="ico ic2" transform="translate(750 72) scale(1)"><rect x="-16" y="4" width="9" height="14" rx="2"/><rect x="-4.5" y="-4" width="9" height="22" rx="2"/><rect x="7" y="-14" width="9" height="32" rx="2"/></g>
-    <rect x="996" y="18" width="108" height="108" rx="31" fill="#052c3d"/>
-    <rect x="996.5" y="18.5" width="107" height="107" rx="30.5" fill="#3fa3c4" fill-opacity="0.2" stroke="#3fa3c4" stroke-width="1.5" stroke-opacity="0.7"/>
-    <g class="ico ic3" transform="translate(1050 72) scale(1.22)"><circle r="21"/><circle r="11"/><circle r="2.5" fill="currentColor" stroke="none"/></g>
+    <rect x="994" y="16" width="112" height="112" rx="31" fill="#052c3d"/>
+    <rect x="994.5" y="16.5" width="111" height="111" rx="30.5" fill="#3fa3c4" fill-opacity="0.22" stroke="#3fa3c4" stroke-width="1.5" stroke-opacity="0.7"/>
+    <g class="ico ic3" transform="translate(1050 72) scale(1.3)"><circle r="21"/><circle r="11"/><circle r="2.5" fill="currentColor" stroke="none"/></g>
     </g>
   <rect x=".5" y=".5" width="1199" height="259" rx="31.5" fill="none" stroke="rgba(143,220,240,0.18)"/>
   <text class="f ttl tt0" x="150" y="170">Capturar</text>
   <text class="f cap cp0" x="150" y="202">Datos de sensores</text>
   <text class="f cap cp0" x="150" y="226">y sistemas</text>
-  <text class="f ttl tt1" x="450" y="170">Proteger</text>
+  <text class="f ttl tt1 mid" x="450" y="170">Proteger</text>
   <text class="f cap cp1" x="450" y="202">Privacidad y seguridad</text>
   <text class="f cap cp1" x="450" y="226">desde el diseño</text>
   <text class="f ttl tt2" x="750" y="170">Decidir</text>
