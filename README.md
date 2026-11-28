@@ -18,6 +18,7 @@ Líder de Transformación Digital y DPO (Delegado de Protección de Datos) en Em
 - Data lake de series de tiempo industriales en la nube.
 - Plataforma corporativa interna (intranet) donde cada área coordina y mide su operación.
 - Integraciones con el ERP de la empresa (stock, ventas y clientes).
+- Programación de PLC y automatización industrial.
 - E-commerce y web corporativa.
 - Desarrollo asistido por agentes de IA y soluciones RAG.
 
@@ -31,6 +32,13 @@ Líder de Transformación Digital y DPO (Delegado de Protección de Datos) en Em
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+
+**Automatización industrial**
+
+![CODESYS](https://img.shields.io/badge/CODESYS-E2001A?style=for-the-badge)
+![TIA Portal](https://img.shields.io/badge/TIA%20Portal-009999?style=for-the-badge&logo=siemens&logoColor=white)
+![PLCnext Engineer](https://img.shields.io/badge/PLCnext%20Engineer-5A9E2F?style=for-the-badge)
+![IEC 61131-3](https://img.shields.io/badge/IEC%2061131--3-37474F?style=for-the-badge)
 
 **Frameworks y runtimes**
 
