@@ -2,62 +2,81 @@
   <title id="t">Flujo en cuatro etapas: capturar datos, protegerlos, decidir con ellos y lograr un resultado medible</title>
   <style>
     .f { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif; }
-    .ttl { font-size: 26px; font-weight: 600; letter-spacing: -0.4px; text-anchor: middle; fill: #f5f5f7; }
-    .tt3 { fill: #2997ff; }
-    .cap { font-size: 17px; text-anchor: middle; fill: #a1a1a6; }
-    .ico { fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; color: #2997ff; }
-    .track { stroke: rgba(255,255,255,0.14); stroke-width: 3; }
-    .seg { stroke: #2997ff; stroke-width: 3; stroke-dasharray: 1; stroke-dashoffset: 0; }
-    @keyframes ic0{0%,6.25%{color:#a1a1a6}13.54%,85.42%{color:#2997ff}93.75%,100%{color:#a1a1a6}}
-    @keyframes tt0{0%,6.25%{fill:#a1a1a6}13.54%,85.42%{fill:#f5f5f7}93.75%,100%{fill:#a1a1a6}}
-    @keyframes cp0{0%,6.25%{opacity:.55}13.54%,85.42%{opacity:1}93.75%,100%{opacity:.55}}
-    @keyframes ic1{0%,26.04%{color:#a1a1a6}33.33%,85.42%{color:#2997ff}93.75%,100%{color:#a1a1a6}}
-    @keyframes tt1{0%,26.04%{fill:#a1a1a6}33.33%,85.42%{fill:#f5f5f7}93.75%,100%{fill:#a1a1a6}}
-    @keyframes cp1{0%,26.04%{opacity:.55}33.33%,85.42%{opacity:1}93.75%,100%{opacity:.55}}
-    @keyframes ic2{0%,45.83%{color:#a1a1a6}53.13%,85.42%{color:#2997ff}93.75%,100%{color:#a1a1a6}}
-    @keyframes tt2{0%,45.83%{fill:#a1a1a6}53.13%,85.42%{fill:#f5f5f7}93.75%,100%{fill:#a1a1a6}}
-    @keyframes cp2{0%,45.83%{opacity:.55}53.13%,85.42%{opacity:1}93.75%,100%{opacity:.55}}
-    @keyframes ic3{0%,65.63%{color:#a1a1a6}72.92%,85.42%{color:#2997ff}93.75%,100%{color:#a1a1a6}}
-    @keyframes tt3{0%,65.63%{fill:#a1a1a6}72.92%,85.42%{fill:#2997ff}93.75%,100%{fill:#a1a1a6}}
-    @keyframes cp3{0%,65.63%{opacity:.55}72.92%,85.42%{opacity:1}93.75%,100%{opacity:.55}}
-    @keyframes rim{0%,65.63%{opacity:0}75.00%,85.42%{opacity:1}93.75%,100%{opacity:0}}
-    @keyframes sg0{0%,13.54%{stroke-dashoffset:1;opacity:1}25.00%,85.42%{stroke-dashoffset:0;opacity:1}90.63%{stroke-dashoffset:0;opacity:0}90.73%,100%{stroke-dashoffset:1;opacity:0}}
-    @keyframes sg1{0%,33.33%{stroke-dashoffset:1;opacity:1}44.79%,85.42%{stroke-dashoffset:0;opacity:1}90.63%{stroke-dashoffset:0;opacity:0}90.73%,100%{stroke-dashoffset:1;opacity:0}}
-    @keyframes sg2{0%,53.13%{stroke-dashoffset:1;opacity:1}64.58%,85.42%{stroke-dashoffset:0;opacity:1}90.63%{stroke-dashoffset:0;opacity:0}90.73%,100%{stroke-dashoffset:1;opacity:0}}
+    .ttl { font-size: 26px; font-weight: 600; letter-spacing: -0.4px; text-anchor: middle; fill: #f2fafc; }
+    .tt3 { fill: #8fdcf0; }
+    .cap { font-size: 17px; text-anchor: middle; fill: #a9cfdb; }
+    .ico { fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; color: #3fa3c4; }
+    .ic0, .ic2 { color: #6fb2c9; }
+    .ic1, .ic3 { color: #8fdcf0; }
+    .ttl.big { font-size: 30px; font-weight: 700; }
+    .rail { fill: none; stroke: rgba(143,220,240,0.28); stroke-width: 3; stroke-linecap: round; }
+    .rail2 { fill: none; stroke: #8fdcf0; stroke-width: 12; stroke-opacity: .07; stroke-linecap: round; }
+    .pg, .pl { fill: none; stroke-linecap: round; stroke-dasharray: 12 38; opacity: 0; }
+    .pg { stroke: #8fdcf0; stroke-width: 11; stroke-opacity: .28; }
+    .pl { stroke: #8fdcf0; stroke-width: 4; }
+    .rg { fill: none; stroke: #3fa3c4; opacity: 0; }
+    .rg1 { opacity: .4; }
+    .rg3 { opacity: 1; }
+    .res { fill: url(#rs); }
+    .pro { fill: url(#rs); opacity: .45; }
+    @keyframes ic0{0%{color:#5f8e9e}13.62%,27.25%{color:#6fb2c9}45.41%,100%{color:#5f8e9e}}
+    @keyframes tt0{0%{fill:#a9cfdb}13.62%,27.25%{fill:#f2fafc}45.41%,100%{fill:#a9cfdb}}
+    @keyframes cp0{0%{opacity:.62}13.62%,27.25%{opacity:1}45.41%,100%{opacity:.62}}
+    @keyframes rg0{0%{opacity:0}13.62%,27.25%{opacity:1}45.41%,100%{opacity:0}}
+    @keyframes ic1{0%{color:#5f8e9e}13.62%,27.25%{color:#8fdcf0}45.41%,100%{color:#5f8e9e}}
+    @keyframes tt1{0%{fill:#a9cfdb}13.62%,27.25%{fill:#f2fafc}45.41%,100%{fill:#a9cfdb}}
+    @keyframes cp1{0%{opacity:.62}13.62%,27.25%{opacity:1}45.41%,100%{opacity:.62}}
+    @keyframes rg1{0%{opacity:0.4}13.62%,27.25%{opacity:1}45.41%,100%{opacity:0.4}}
+    @keyframes ic2{0%{color:#5f8e9e}13.62%,27.25%{color:#6fb2c9}45.41%,100%{color:#5f8e9e}}
+    @keyframes tt2{0%{fill:#a9cfdb}13.62%,27.25%{fill:#f2fafc}45.41%,100%{fill:#a9cfdb}}
+    @keyframes cp2{0%{opacity:.62}13.62%,27.25%{opacity:1}45.41%,100%{opacity:.62}}
+    @keyframes rg2{0%{opacity:0}13.62%,27.25%{opacity:1}45.41%,100%{opacity:0}}
+    @keyframes ic3{0%{color:#5f8e9e}21.42%,42.85%{color:#8fdcf0}71.41%,100%{color:#5f8e9e}}
+    @keyframes tt3{0%{fill:#a9cfdb}21.42%,42.85%{fill:#8fdcf0}71.41%,100%{fill:#a9cfdb}}
+    @keyframes cp3{0%{opacity:.62}21.42%,42.85%{opacity:1}71.41%,100%{opacity:.62}}
+    @keyframes rg3{0%{opacity:0.6}21.42%,42.85%{opacity:1}71.41%,100%{opacity:0.6}}
+    @keyframes rs3{0%{opacity:.55}21.42%,42.85%{opacity:1}71.41%,100%{opacity:.55}}
     @media (prefers-reduced-motion: no-preference) {
-    .ic0{animation:ic0 9.6s cubic-bezier(0.22, 1, 0.36, 1) infinite}.tt0{animation:tt0 9.6s cubic-bezier(0.22, 1, 0.36, 1) infinite}.cp0{animation:cp0 9.6s cubic-bezier(0.22, 1, 0.36, 1) infinite}
-    .ic1{animation:ic1 9.6s cubic-bezier(0.22, 1, 0.36, 1) infinite}.tt1{animation:tt1 9.6s cubic-bezier(0.22, 1, 0.36, 1) infinite}.cp1{animation:cp1 9.6s cubic-bezier(0.22, 1, 0.36, 1) infinite}
-    .ic2{animation:ic2 9.6s cubic-bezier(0.22, 1, 0.36, 1) infinite}.tt2{animation:tt2 9.6s cubic-bezier(0.22, 1, 0.36, 1) infinite}.cp2{animation:cp2 9.6s cubic-bezier(0.22, 1, 0.36, 1) infinite}
-    .ic3{animation:ic3 9.6s cubic-bezier(0.22, 1, 0.36, 1) infinite}.tt3{animation:tt3 9.6s cubic-bezier(0.22, 1, 0.36, 1) infinite}.cp3{animation:cp3 9.6s cubic-bezier(0.22, 1, 0.36, 1) infinite}
-    .rim{animation:rim 9.6s cubic-bezier(0.22, 1, 0.36, 1) infinite}
-    .sg0{animation:sg0 9.6s cubic-bezier(.65,0,.35,1) infinite}
-    .sg1{animation:sg1 9.6s cubic-bezier(.65,0,.35,1) infinite}
-    .sg2{animation:sg2 9.6s cubic-bezier(.65,0,.35,1) infinite}
+      .ic0{animation:ic0 10s cubic-bezier(0.22, 1, 0.36, 1) 8.76s infinite}.tt0{animation:tt0 10s cubic-bezier(0.22, 1, 0.36, 1) 8.76s infinite}.cp0{animation:cp0 10s cubic-bezier(0.22, 1, 0.36, 1) 8.76s infinite}.rg0{animation:rg0 10s cubic-bezier(0.22, 1, 0.36, 1) 8.76s infinite}
+      .ic1{animation:ic1 10s cubic-bezier(0.22, 1, 0.36, 1) 4.14s infinite}.tt1{animation:tt1 10s cubic-bezier(0.22, 1, 0.36, 1) 4.14s infinite}.cp1{animation:cp1 10s cubic-bezier(0.22, 1, 0.36, 1) 4.14s infinite}.rg1{animation:rg1 10s cubic-bezier(0.22, 1, 0.36, 1) 4.14s infinite}
+      .ic2{animation:ic2 10s cubic-bezier(0.22, 1, 0.36, 1) 9.52s infinite}.tt2{animation:tt2 10s cubic-bezier(0.22, 1, 0.36, 1) 9.52s infinite}.cp2{animation:cp2 10s cubic-bezier(0.22, 1, 0.36, 1) 9.52s infinite}.rg2{animation:rg2 10s cubic-bezier(0.22, 1, 0.36, 1) 9.52s infinite}
+      .ic3{animation:ic3 10s cubic-bezier(0.22, 1, 0.36, 1) 4.90s infinite}.tt3{animation:tt3 10s cubic-bezier(0.22, 1, 0.36, 1) 4.90s infinite}.cp3{animation:cp3 10s cubic-bezier(0.22, 1, 0.36, 1) 4.90s infinite}.rg3{animation:rg3 10s cubic-bezier(0.22, 1, 0.36, 1) 4.90s infinite}.rs3{animation:rs3 10s cubic-bezier(0.22, 1, 0.36, 1) 4.90s infinite}
+      .pg, .pl { animation: flow 10s linear infinite, fadein 1.5s ease .4s both; }
     }
+    @keyframes flow { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -50; } }
+    @keyframes fadein { from { opacity: 0; } to { opacity: .95; } }
   </style>
-  <rect width="1200" height="260" rx="32" fill="#0b0b0c"/>
-  <rect x=".5" y=".5" width="1199" height="259" rx="31.5" fill="none" stroke="rgba(255,255,255,0.10)"/>
-  <g aria-hidden="true">
-    <rect x="106" y="28" width="88" height="88" rx="26" fill="#1d1d1f"/>
-    <rect x="106.5" y="28.5" width="87" height="87" rx="25.5" fill="none" stroke="rgba(255,255,255,0.10)"/>
-    <g class="ico ic0" transform="translate(150 72)"><g transform="translate(3 0)"><circle cx="-9" cy="0" r="3" fill="currentColor" stroke="none"/><path d="M-3.2 -6.9A9 9 0 0 1 -3.2 6.9M1.3 -12.3A16 16 0 0 1 1.3 12.3M5.8 -17.6A23 23 0 0 1 5.8 17.6"/></g></g>
-    <line class="track" x1="210" y1="72" x2="390" y2="72"/>
-    <line class="seg sg0" x1="210" y1="72" x2="390" y2="72" pathLength="1"/>
-    <rect x="406" y="28" width="88" height="88" rx="26" fill="#1d1d1f"/>
-    <rect x="406.5" y="28.5" width="87" height="87" rx="25.5" fill="none" stroke="rgba(255,255,255,0.10)"/>
-    <g class="ico ic1" transform="translate(450 72)"><path d="M0 -21L16 -15V2C16 12 8 19 0 22C-8 19 -16 12 -16 2V-15Z"/><path d="M-7 2L-2 7L8 -6"/></g>
-    <line class="track" x1="510" y1="72" x2="690" y2="72"/>
-    <line class="seg sg1" x1="510" y1="72" x2="690" y2="72" pathLength="1"/>
-    <rect x="706" y="28" width="88" height="88" rx="26" fill="#1d1d1f"/>
-    <rect x="706.5" y="28.5" width="87" height="87" rx="25.5" fill="none" stroke="rgba(255,255,255,0.10)"/>
-    <g class="ico ic2" transform="translate(750 72)"><rect x="-16" y="4" width="9" height="14" rx="2"/><rect x="-4.5" y="-4" width="9" height="22" rx="2"/><rect x="7" y="-14" width="9" height="32" rx="2"/></g>
-    <line class="track" x1="810" y1="72" x2="990" y2="72"/>
-    <line class="seg sg2" x1="810" y1="72" x2="990" y2="72" pathLength="1"/>
-    <rect x="1006" y="28" width="88" height="88" rx="26" fill="#1d1d1f"/>
-    <rect x="1006.5" y="28.5" width="87" height="87" rx="25.5" fill="none" stroke="rgba(255,255,255,0.10)"/>
-    <rect class="rim" x="1006.75" y="28.75" width="86.5" height="86.5" rx="25.3" fill="#2997ff" fill-opacity=".12" stroke="#2997ff" stroke-width="1.5"/>
-    <g class="ico ic3" transform="translate(1050 72)"><circle r="21"/><circle r="11"/><circle r="2.5" fill="currentColor" stroke="none"/></g>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#01141c"/><stop offset="1" stop-color="#00314a"/></linearGradient>
+    <radialGradient id="rs" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#3fa3c4" stop-opacity="0.3"/><stop offset="1" stop-color="#3fa3c4" stop-opacity="0"/></radialGradient>
+    <pattern id="dp" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="rgba(143,220,240,0.10)"/></pattern>
+    <clipPath id="c"><rect width="1200" height="260" rx="32"/></clipPath>
+  </defs>
+  <rect width="1200" height="260" rx="32" fill="url(#bg)"/>
+  <g clip-path="url(#c)" aria-hidden="true">
+    <rect width="1200" height="260" fill="url(#dp)"/>
+    <circle class="pro" cx="450" cy="72" r="80"/>
+    <circle class="res rs3" cx="1050" cy="72" r="140"/>
+    <path class="rail2" d="M40 72 H194 C260 30 340 114 406 72 H494 C560 30 640 114 706 72 H794 C860 30 940 114 1006 72 H1160"/>
+    <path class="rail" d="M40 72 H194 C260 30 340 114 406 72 H494 C560 30 640 114 706 72 H794 C860 30 940 114 1006 72 H1160" pathLength="100"/>
+    <path class="pg" d="M40 72 H194 C260 30 340 114 406 72 H494 C560 30 640 114 706 72 H794 C860 30 940 114 1006 72 H1160" pathLength="100"/>
+    <path class="pl" d="M40 72 H194 C260 30 340 114 406 72 H494 C560 30 640 114 706 72 H794 C860 30 940 114 1006 72 H1160" pathLength="100"/>
+    <rect class="rg rg1" x="397" y="19" width="106" height="106" rx="33" stroke-width="1.75"/>
+    <rect class="rg rg3" x="989" y="11" width="122" height="122" rx="38" stroke-width="2.5"/>
+    <rect x="106" y="28" width="88" height="88" rx="26" fill="#052c3d"/>
+    <rect x="106.5" y="28.5" width="87" height="87" rx="25.5" fill="none" fill-opacity="0" stroke="rgba(143,220,240,0.22)" stroke-width="1" stroke-opacity="1"/>
+    <g class="ico ic0" transform="translate(150 72) scale(1)"><g transform="translate(3 0)"><circle cx="-9" cy="0" r="3" fill="currentColor" stroke="none"/><path d="M-3.2 -6.9A9 9 0 0 1 -3.2 6.9M1.3 -12.3A16 16 0 0 1 1.3 12.3M5.8 -17.6A23 23 0 0 1 5.8 17.6"/></g></g>
+    <rect x="404" y="26" width="92" height="92" rx="26" fill="#052c3d"/>
+    <rect x="404.5" y="26.5" width="91" height="91" rx="25.5" fill="#3fa3c4" fill-opacity="0.07" stroke="#3fa3c4" stroke-width="1.5" stroke-opacity="0.7"/>
+    <g class="ico ic1" transform="translate(450 72) scale(1)"><path d="M0 -21L16 -15V2C16 12 8 19 0 22C-8 19 -16 12 -16 2V-15Z"/><path d="M-7 2L-2 7L8 -6"/></g>
+    <rect x="706" y="28" width="88" height="88" rx="26" fill="#052c3d"/>
+    <rect x="706.5" y="28.5" width="87" height="87" rx="25.5" fill="none" fill-opacity="0" stroke="rgba(143,220,240,0.22)" stroke-width="1" stroke-opacity="1"/>
+    <g class="ico ic2" transform="translate(750 72) scale(1)"><rect x="-16" y="4" width="9" height="14" rx="2"/><rect x="-4.5" y="-4" width="9" height="22" rx="2"/><rect x="7" y="-14" width="9" height="32" rx="2"/></g>
+    <rect x="996" y="18" width="108" height="108" rx="31" fill="#052c3d"/>
+    <rect x="996.5" y="18.5" width="107" height="107" rx="30.5" fill="#3fa3c4" fill-opacity="0.2" stroke="#3fa3c4" stroke-width="1.5" stroke-opacity="0.7"/>
+    <g class="ico ic3" transform="translate(1050 72) scale(1.22)"><circle r="21"/><circle r="11"/><circle r="2.5" fill="currentColor" stroke="none"/></g>
     </g>
+  <rect x=".5" y=".5" width="1199" height="259" rx="31.5" fill="none" stroke="rgba(143,220,240,0.18)"/>
   <text class="f ttl tt0" x="150" y="170">Capturar</text>
   <text class="f cap cp0" x="150" y="202">Datos de sensores</text>
   <text class="f cap cp0" x="150" y="226">y sistemas</text>
@@ -67,7 +86,7 @@
   <text class="f ttl tt2" x="750" y="170">Decidir</text>
   <text class="f cap cp2" x="750" y="202">Información útil</text>
   <text class="f cap cp2" x="750" y="226">para cada área</text>
-  <text class="f ttl tt3" x="1050" y="170">Resultado</text>
-  <text class="f cap cp3" x="1050" y="202">Un resultado medible</text>
-  <text class="f cap cp3" x="1050" y="226">para el cliente</text>
+  <text class="f ttl tt3 big" x="1050" y="176">Resultado</text>
+  <text class="f cap cp3" x="1050" y="208">Un resultado medible</text>
+  <text class="f cap cp3" x="1050" y="232">para el cliente</text>
   </svg>
