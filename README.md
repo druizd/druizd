@@ -8,7 +8,7 @@
 
 </div>
 
-<p align="center">Líder de Transformación Digital y DPO (Delegado de Protección de Datos) en Emeltec. Trabajo en la integración de datos industriales (IIoT) y en la protección de la privacidad de la información.</p>
+<p align="center"><strong>Perfil OT/IT</strong>: conecto la operación industrial (OT) con las tecnologías de la información (IT).<br>Líder de Transformación Digital y DPO (Delegado de Protección de Datos) en Emeltec. Trabajo en la integración de datos industriales (IIoT) y en la protección de la privacidad de la información.</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/dpr-maverick/">
