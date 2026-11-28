@@ -48,7 +48,7 @@ Líder de Transformación Digital y DPO (Delegado de Protección de Datos) en Em
 **Inteligencia artificial**
 
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
-![Engram](https://img.shields.io/badge/Engram-5B4B8A?style=for-the-badge)
+![Memoria persistente](https://img.shields.io/badge/Memoria%20persistente-5B4B8A?style=for-the-badge)
 ![RAG](https://img.shields.io/badge/RAG-0F766E?style=for-the-badge)
 
 **Plataforma**
