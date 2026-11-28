@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 136" width="120" height="136" role="img" aria-label="IEC 61131-3">
+<title>IEC 61131-3</title>
+<rect x="1" y="1" width="118" height="134" rx="16" fill="#0f2a3a" stroke="#1e4a57" stroke-width="2"/>
+<g transform="translate(34 18) scale(2.1667)" fill="none" stroke="#9FD8D0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6zM15 3v4h4M9 12h7M9 16h7"/></g>
+<g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#f1f7fa" text-anchor="middle"><text x="60" y="99">IEC</text><text x="60" y="118">61131-3</text></g>
+</svg>

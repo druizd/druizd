@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-labelledby="t">
-  <title id="t">Flujo de trabajo: capturar datos, protegerlos y convertirlos en decisiones</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 252" width="1200" height="252" role="img" aria-labelledby="t">
+  <title id="t">Flujo de trabajo en cuatro etapas: capturar datos, protegerlos, decidir con ellos y lograr un resultado medible</title>
   <style>
     .sans { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
     .ttl { font-size: 28px; font-weight: 700; fill: #f1f7fa; text-anchor: middle; }
@@ -8,18 +8,20 @@
     .rail { stroke: #1e4a57; stroke-width: 2.5; fill: none; }
     .chev { stroke: #2dd4bf; stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; opacity: .8; }
     .back { fill: #0f2a3a; stroke: #1e4a57; stroke-width: 2; }
+    .goal { fill: #0f2a3a; stroke: #2dd4bf; stroke-width: 3.5; }
+    .goalfill { fill: #2dd4bf; opacity: .16; }
     .ico { fill: none; stroke: #7fb7c2; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
-    .shield { fill: #0f2a3a; stroke: #2dd4bf; stroke-width: 4; stroke-linejoin: round; }
+    .gico { fill: none; stroke: #2dd4bf; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+    .shield { fill: #0f2a3a; stroke: #2dd4bf; stroke-width: 3.5; stroke-linejoin: round; }
     .check { fill: none; stroke: #2dd4bf; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
-    .halo { fill: none; stroke: #2dd4bf; stroke-width: 3; transform-box: fill-box; transform-origin: center; animation: halo 1.6666666666666667s ease-out infinite; opacity: 0; }
+    .halo { fill: none; stroke: #2dd4bf; stroke-width: 3; transform-box: fill-box; transform-origin: center; opacity: 0; animation: halo 1.6666666666666667s ease-out infinite; }
     .pk { fill: #6f98a4; opacity: 0; animation: travel 5s linear infinite; }
-    .grid { stroke: #16394a; stroke-width: 1; }
     @keyframes travel {
       0% { transform: translateX(60px); opacity: 0; fill: #6f98a4; }
-      6% { opacity: 1; }
-      44% { fill: #6f98a4; }
-      52% { fill: #2dd4bf; }
-      94% { opacity: 1; }
+      5% { opacity: 1; }
+      30% { fill: #6f98a4; }
+      38% { fill: #2dd4bf; }
+      95% { opacity: 1; }
       100% { transform: translateX(1140px); opacity: 0; fill: #2dd4bf; }
     }
     @keyframes halo { 0% { opacity: 0; transform: scale(.92); } 44% { opacity: .75; transform: scale(1); } 100% { opacity: 0; transform: scale(1.25); } }
@@ -34,40 +36,56 @@
       <stop offset="1" stop-color="#0f2a3a"/>
     </linearGradient>
   </defs>
-  <rect width="1200" height="240" rx="14" fill="url(#bg)"/>
+  <rect width="1200" height="252" rx="14" fill="url(#bg)"/>
   <g aria-hidden="true">
     <line class="rail" x1="60" y1="70" x2="1140" y2="70"/>
-    <path class="chev" d="M392 61 L402 70 L392 79"/>
-    <path class="chev" d="M792 61 L802 70 L792 79"/>
+    <path class="chev" d="M292 61 L302 70 L292 79"/>
+    <path class="chev" d="M592 61 L602 70 L592 79"/>
+    <path class="chev" d="M892 61 L902 70 L892 79"/>
 
-    <circle class="back" cx="200" cy="70" r="44"/>
-    <g class="ico" transform="translate(5,0)">
+    <circle class="back" cx="150" cy="70" r="44"/>
+    <g class="ico" transform="translate(-45,0)">
       <circle cx="184" cy="70" r="5" fill="#7fb7c2"/>
       <path d="M193 59.3 A14 14 0 0 1 193 80.7"/>
       <path d="M200.7 50.1 A26 26 0 0 1 200.7 89.9"/>
       <path d="M208.4 40.9 A38 38 0 0 1 208.4 99.1"/>
     </g>
 
-    <circle class="halo" cx="600" cy="72" r="54"/>
-    <path class="shield" d="M600 30 L636 43 V72 C636 93 620 105 600 112 C580 105 564 93 564 72 V43 Z"/>
-    <path class="check" d="M584 72 L596 84 L618 59"/>
+    <circle class="halo" cx="450" cy="72" r="54" style="animation-delay:-0.594s"/>
+    <path class="shield" d="M450 32 L482 44 V72 C482 91 468 102 450 108 C432 102 418 91 418 72 V44 Z"/>
+    <path class="check" d="M435 72 L446 83 L466 60"/>
 
-    <circle class="back" cx="1000" cy="70" r="44"/>
+    <circle class="back" cx="750" cy="70" r="44"/>
     <g class="ico">
-      <path d="M974 98 H1026"/>
-      <rect x="976" y="78" width="12" height="20" rx="2"/>
-      <rect x="994" y="62" width="12" height="36" rx="2"/>
-      <rect x="1012" y="44" width="12" height="54" rx="2"/>
+      <path d="M724 98 H776"/>
+      <rect x="726" y="78" width="12" height="20" rx="2"/>
+      <rect x="744" y="62" width="12" height="36" rx="2"/>
+      <rect x="762" y="44" width="12" height="54" rx="2"/>
+    </g>
+
+    <circle class="halo" cx="1050" cy="70" r="58" style="animation-delay:-1.150s"/>
+    <circle class="goal" cx="1050" cy="70" r="50"/>
+    <circle class="goalfill" cx="1050" cy="70" r="50"/>
+    <g class="gico">
+      <circle cx="1050" cy="70" r="30"/>
+      <circle cx="1050" cy="70" r="16"/>
+      <circle cx="1050" cy="70" r="4" fill="#2dd4bf"/>
     </g>
 
     <circle class="pk" cx="0" cy="70" r="6" style="animation-delay:0.000s"/>
     <circle class="pk" cx="0" cy="70" r="6" style="animation-delay:-1.667s"/>
     <circle class="pk" cx="0" cy="70" r="6" style="animation-delay:-3.333s"/>
   </g>
-  <text class="sans ttl" x="200" y="165">Capturar</text>
-  <text class="sans cap" x="200" y="198">Datos de sensores y sistemas</text>
-  <text class="sans ttl hot" x="600" y="165">Proteger</text>
-  <text class="sans cap" x="600" y="198">Privacidad y seguridad desde el diseño</text>
-  <text class="sans ttl" x="1000" y="165">Decidir</text>
-  <text class="sans cap" x="1000" y="198">Información útil para cada área</text>
+  <text class="sans ttl" x="150" y="165">Capturar</text>
+  <text class="sans cap" x="150" y="200">Datos de sensores</text>
+  <text class="sans cap" x="150" y="226">y sistemas</text>
+  <text class="sans ttl" x="450" y="165">Proteger</text>
+  <text class="sans cap" x="450" y="200">Privacidad y seguridad</text>
+  <text class="sans cap" x="450" y="226">desde el diseño</text>
+  <text class="sans ttl" x="750" y="165">Decidir</text>
+  <text class="sans cap" x="750" y="200">Información útil</text>
+  <text class="sans cap" x="750" y="226">para cada área</text>
+  <text class="sans ttl hot" x="1050" y="165">Resultado</text>
+  <text class="sans cap" x="1050" y="200">Un resultado medible</text>
+  <text class="sans cap" x="1050" y="226">para el cliente</text>
 </svg>
