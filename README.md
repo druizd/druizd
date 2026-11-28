@@ -50,11 +50,6 @@
     <img src="assets/stack/rust-light.svg" alt="Rust" width="92">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/python-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/stack/python-light.svg">
-    <img src="assets/stack/python-light.svg" alt="Python" width="92">
-  </picture>
-  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stack/typescript-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/stack/typescript-light.svg">
     <img src="assets/stack/typescript-light.svg" alt="TypeScript" width="92">
@@ -65,9 +60,9 @@
     <img src="assets/stack/javascript-light.svg" alt="JavaScript" width="92">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/shell-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/stack/shell-light.svg">
-    <img src="assets/stack/shell-light.svg" alt="Shell" width="92">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/python-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/python-light.svg">
+    <img src="assets/stack/python-light.svg" alt="Python" width="92">
   </picture>
 </p>
 
